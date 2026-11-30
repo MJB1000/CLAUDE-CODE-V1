@@ -1,82 +1,63 @@
-# 🛰️ Repo Radar — 2026-11-29
+# 🛰️ Repo Radar — 2026-11-30
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
-_23 new · last 120d · ≥150⭐ · momentum + 7-day risers._
+_13 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[khushitheonexai-cloud/events-tracker](https://github.com/khushitheonexai-cloud/events-tracker)** — ⭐ 209 · 94.4/day · HTML · since 2026-11-26
-   > Events Tracker: Team calendar for events, talks and forums
-2. **[SXP-Simon/Panache](https://github.com/SXP-Simon/Panache)** — ⭐ 709 · 11.9/day · Dart · since 2026-09-30
-   > 「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants…
-3. **[LofiSu/LofiBot](https://github.com/LofiSu/LofiBot)** — ⭐ 164 · 5.8/day · TypeScript · since 2026-10-31
-   > A local-first TypeScript AI agent that turns messages and scheduled events into tasks, with a Router and background Workers.
+1. **[nexu-io/opengame](https://github.com/nexu-io/opengame)** — ⭐ 3,672 · 784.1/day · TypeScript · since 2026-11-25
+   > The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex…
+2. **[sol1560/Captae](https://github.com/sol1560/Captae)** — ⭐ 1,234 · 363.3/day · Rust · since 2026-11-26
+   > Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+3. **[erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)** — ⭐ 880 · 118.5/day · Rust · since 2026-11-22
+   > Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats…
 
 ## Multimodal AI
 
-1. **[busygktrider92-lab/job-search-bot](https://github.com/busygktrider92-lab/job-search-bot)** — ⭐ 210 · 95.7/day · HTML · since 2026-11-26
-   > Community-driven job search bot for Telegram with smart filters, instant alerts, and resume tailorin
-2. **[Niruthiya04/echomind-voice-assistant](https://github.com/Niruthiya04/echomind-voice-assistant)** — ⭐ 210 · 94.7/day · HTML · since 2026-11-26
-   > EchoMind: Local-First Voice Memory Assistant with Live Transcription and Private RAG
-3. **[THUSI-Lab/GameScaling](https://github.com/THUSI-Lab/GameScaling)** — ⭐ 617 · 12.5/day · Python · since 2026-10-10
-   > Scaling in Games: Continued Pre-Training for Embodied Agents in Diverse Virtual Worlds. Weights on Hugging Face.
+1. **[fishaudio/fish-audio-hermes](https://github.com/fishaudio/fish-audio-hermes)** — ⭐ 364 · 6.5/day · Python · since 2026-10-05
+   > Your Hermes agent speaks and listens with Fish Audio: expressive voices in 80+ languages, voice design, live dictation.
+2. **[biantsh/mesa](https://github.com/biantsh/mesa)** — ⭐ 166 · 5.3/day · Rust · since 2026-10-29
+   > Local semantic file search. Find documents, images, audio and videos by meaning.
+3. **[unclejobs-ai/motion-video-skill](https://github.com/unclejobs-ai/motion-video-skill)** — ⭐ 159 · 2.7/day · JavaScript · since 2026-10-02
+   > Agent Skill for 15–90 s motion graphics, promo and character videos: reference analysis, seven stage gates, Remotion and HyperFrames…
 
 ## Marketing & analytics tech
 
-1. **[fercoev/youtube-stats-tool](https://github.com/fercoev/youtube-stats-tool)** — ⭐ 212 · 102.6/day · HTML · since 2026-11-27
-   > YouTube Stats Tool: Desktop Analytics Dashboard for Channel Metrics and Performance Insights
+_Nothing new this run._
 
 ## Web/app dev stack
 
-1. **[ugurroski-commits/ticktock-automation](https://github.com/ugurroski-commits/ticktock-automation)** — ⭐ 208 · 99.7/day · HTML · since 2026-11-27
-   > TickTock Automation: Community-Driven Cross-Platform Publishing Pipeline
-2. **[GanymedeNil/Keypost](https://github.com/GanymedeNil/Keypost)** — ⭐ 156 · 14.2/day · Go · since 2026-11-18
-   > Self-hosted license keys and file delivery on Stripe. A drop-in, API-compatible replacement for Lemon Squeezy Digital Fulfillment, with…
+_Nothing new this run._
 
 ## Self-development & productivity
 
-_Nothing new this run._
+1. **[EricTechPro/jarvis](https://github.com/EricTechPro/jarvis)** — ⭐ 189 · 25.8/day · JavaScript · since 2026-11-22
+   > Talk to your computer like Jarvis. It sees your screen, points, draws, clicks and calls tools, all grounded in your second brain.
+2. **[lordnordic-debug/StradaOS](https://github.com/lordnordic-debug/StradaOS)** — ⭐ 540 · 21.2/day · Java · since 2026-11-04
+   > A new lease on life for your vehicle’s Android screen.
 
 ## Claude & agent design craft
 
-1. **[ontogr/agentic-graphrag](https://github.com/ontogr/agentic-graphrag)** — ⭐ 167 · 1.7/day · Python · since 2026-08-20
-   > Context graphs that connect enterprise knowledge, conversation history, and decision traces
+1. **[cskwork/scopeweaver](https://github.com/cskwork/scopeweaver)** — ⭐ 1,206 · 20.6/day · Go · since 2026-10-02
+   > Self-hosted multi-agent security exploration console (Go, embedded Next.js, PostgreSQL, 6 locales, AGPL-3.0).
 
 ## Community & social media management
 
-1. **[mkiroles51-glitch/youtube-automation-bot](https://github.com/mkiroles51-glitch/youtube-automation-bot)** — ⭐ 212 · 102.6/day · HTML · since 2026-11-27
-   > Community-built YouTube Automation Bot for Discord and Telegram - tweak the setup and run it your wa
-2. **[smallkids868/ts3-music-bot](https://github.com/smallkids868/ts3-music-bot)** — ⭐ 211 · 101.4/day · HTML · since 2026-11-27
-   > TS3 Music Bot: Community-Powered Music for Discord and Telegram, Friendly and Feature-Rich
-3. **[mddark826/rpocket-agentower](https://github.com/mddark826/rpocket-agentower)** — ⭐ 213 · 100.2/day · HTML · since 2026-11-26
-   > Rpocket Agentower: community-driven bot for Telegram and Discord chat control
-
-🌱 **Rising fast** — small repos gaining stars (7d)
-
-4. **[craka962-max/social-content-automation](https://github.com/craka962-max/social-content-automation)** — ⭐ 210 · 📈 210⭐ in 2d · HTML · since 2026-11-26
-   > Social Content Automation: Community-Driven Content Generation and Publishing Bot for Discord and Te
-5. **[TaimoorAliAmeer/autoq-bot](https://github.com/TaimoorAliAmeer/autoq-bot)** — ⭐ 207 · 📈 207⭐ in 2d · HTML · since 2026-11-26
-   > AutoQ Bot: Community-Powered Queue Management for Discord and Telegram
+_Nothing new this run._
 
 ## Customer-service AI agents
 
-1. **[khalilur14103026/crypto-accumulation-scanner](https://github.com/khalilur14103026/crypto-accumulation-scanner)** — ⭐ 211 · 94.0/day · HTML · since 2026-11-26
-   > Community-Driven Crypto Accumulation Scanner with Telegram Alerts and Rich Features
+_Nothing new this run._
 
 ## Meta inbox & omnichannel AI agents
 
-1. **[coelhobugado/whatsapp-figurinhas-com-som](https://github.com/coelhobugado/whatsapp-figurinhas-com-som)** — ⭐ 45 · 11.4/day · TypeScript · since 2026-11-25
-   > 🔊 Bot de WhatsApp que transforma vídeos em figurinhas animadas com som · WhatsApp sound sticker bot (Node.js, Baileys, FFmpeg)
-2. **[engrshuvodas/leadwave-whatsapp-interactive-buttons](https://github.com/engrshuvodas/leadwave-whatsapp-interactive-buttons)** — ⭐ 55 · 8.0/day · HTML · since 2026-11-22
-   > LeadWave — WhatsApp Interactive Messaging & Account Health Monitoring A WhatsApp automation platform featuring interactive buttons, message…
-3. **[diegovasquez-ai/builder-crm](https://github.com/diegovasquez-ai/builder-crm)** — ⭐ 40 · 0.7/day · TypeScript · since 2026-10-02
-   > ARM open source y self-hosted: CRM agentico con WhatsApp, Instagram y Messenger en una bandeja. El agente responde, califica, completa la…
+_Nothing new this run._
 
 ## Wildcard — adjacent leverage
 
-1. **[hassaanua01-cpu/build-html-ppt-skill](https://github.com/hassaanua01-cpu/build-html-ppt-skill)** — ⭐ 210 · 93.3/day · HTML · since 2026-11-26
-   > Build HTML PPT Skill: Audience-Aware Slides and Speaker Notes Template
+1. **[Goblinmine/homelab-diagram](https://github.com/Goblinmine/homelab-diagram)** — ⭐ 2,127 · 94.1/day · C# · since 2026-11-07
+   > Browser editor for homelab network diagrams that knows switch ports, VLANs, servers and VMs. Describe your lab or let an AI do it, then…
 
 ## Ads & paid growth
 
@@ -84,12 +65,12 @@ _Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[ake0012/reels-tracker](https://github.com/ake0012/reels-tracker)** — ⭐ 212 · 99.6/day · HTML · since 2026-11-26
-   > Reels Tracker: Elegant Insights for Your Reels Activity and Performance
-2. **[Soulrant/supoclip-opus-studio](https://github.com/Soulrant/supoclip-opus-studio)** — ⭐ 210 · 99.4/day · HTML · since 2026-11-26
-   > SupoClip Opus Studio: Autonomous short-form video workflow for visual storytellers
-3. **[gnipbao/moodreel](https://github.com/gnipbao/moodreel)** — ⭐ 232 · 6.3/day · JavaScript · since 2026-10-23
-   > Moodboard in, reel out: distill a visual and motion style from references, then render new code-drawn films in it.
+1. **[shiz81463/vertical-drama-director-skills](https://github.com/shiz81463/vertical-drama-director-skills)** — ⭐ 175 · 12.4/day · JavaScript · since 2026-11-16
+   > End-to-end AI vertical short-drama agent pipeline (Storyboard v6 + Yijing V2.0 Prompt Compiler + Jianying/CapCut Pro Draft & Frame-Level…
+2. **[omnimux-ai/omnimux-client](https://github.com/omnimux-ai/omnimux-client)** — ⭐ 154 · 9.2/day · JavaScript · since 2026-11-13
+   > Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC…
+3. **[HKUST-LongGroup/uniavc-model](https://github.com/HKUST-LongGroup/uniavc-model)** — ⭐ 269 · 4.4/day · Python · since 2026-09-30
+   > [arXiv 2026] Unified Audio-Video Creation via Progressive Training and Asymmetric Scheduling
 
 ## E-commerce & Shopify
 
