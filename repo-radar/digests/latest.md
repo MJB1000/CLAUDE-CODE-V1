@@ -1,4 +1,4 @@
-# 🛰️ Repo Radar — 2026-12-02
+# 🛰️ Repo Radar — 2026-12-03
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
@@ -6,19 +6,16 @@ _16 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[sherwinvishesh/clara](https://github.com/sherwinvishesh/clara)** — ⭐ 712 · 124.5/day · TypeScript · since 2026-11-26
-   > Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board…
-2. **[notinferred/keypaste](https://github.com/notinferred/keypaste)** — ⭐ 1,018 · 11.6/day · C# · since 2026-09-05
-   > Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve…
-3. **[Continuum-AI-Corp/Orca-AI-Incident-Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive)** — ⭐ 667 · 8.9/day · HTML · since 2026-09-18
-   > An open database of real-world AI agent incidents.
+1. **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** — ⭐ 4,570 · 4053.0/day · Rust · since 2026-12-02
+   > A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+2. **[Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)** — ⭐ 11,077 · 115.5/day · Shell · since 2026-08-29
+   > Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.
+3. **[goodnight000/api-anything](https://github.com/goodnight000/api-anything)** — ⭐ 4,217 · 62.6/day · TypeScript · since 2026-09-27
+   > Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.
 
 ## Multimodal AI
 
-1. **[Luofeng-Cloud/WeChat-AI-AutoReply](https://github.com/Luofeng-Cloud/WeChat-AI-AutoReply)** — ⭐ 300 · 3.9/day · Python · since 2026-09-16
-   > 基于视觉感知与 Win32 无痕挂载的 PC 微信 AI 自动回复 —— 100% 鼠标 0 移动、虚拟离屏隐形、毫秒级响应与白名单硬核防火墙 (Zero-Mouse, Virtual Off-Screen AI Auto-Reply Assistant for WeChat…
-2. **[waltstephen/CaPtain](https://github.com/waltstephen/CaPtain)** — ⭐ 151 · 2.0/day · Python · since 2026-09-16
-   > CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents — CaPtain-Harness, SFT and RL training code, benchmark adapters
+_Nothing new this run._
 
 ## Marketing & analytics tech
 
@@ -26,18 +23,21 @@ _Nothing new this run._
 
 ## Web/app dev stack
 
-1. **[mocasus/unprompted](https://github.com/mocasus/unprompted)** — ⭐ 522 · 169.5/day · JavaScript · since 2026-11-29
-   > Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate…
+_Nothing new this run._
 
 ## Self-development & productivity
 
-1. **[ptonlix/OneSelf](https://github.com/ptonlix/OneSelf)** — ⭐ 153 · 3.7/day · TypeScript · since 2026-10-22
-   > One self. One context. Every AI.
+1. **[KettuAI/Kettu](https://github.com/KettuAI/Kettu)** — ⭐ 357 · 8.1/day · TypeScript · since 2026-10-20
+   > Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.
+2. **[cristipufu/strata-files](https://github.com/cristipufu/strata-files)** — ⭐ 380 · 7.2/day · Swift · since 2026-10-11
+   > Strata Files: a fast, native, keyboard-first file manager and Finder alternative for macOS. Instant search, live folder sizes, disk usage…
 
 ## Claude & agent design craft
 
-1. **[eladlaor/hallucinations-math-lab](https://github.com/eladlaor/hallucinations-math-lab)** — ⭐ 182 · 13.1/day · Python · since 2026-11-18
-   > A research playground: evaluating entropy based methods for hallucination detection in open-weight language models
+1. **[finiteloop/truss](https://github.com/finiteloop/truss)** — ⭐ 730 · 198.9/day · Rust · since 2026-11-30
+   > Truss is a programming language designed for agent-written software
+2. **[flyhero/antumi](https://github.com/flyhero/antumi)** — ⭐ 755 · 10.9/day · TypeScript · since 2026-09-25
+   > 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working…
 
 ## Community & social media management
 
@@ -49,14 +49,15 @@ _Nothing new this run._
 
 ## Meta inbox & omnichannel AI agents
 
-1. **[matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow)** — ⭐ 150 · 150.0/day · JavaScript · since 2026-12-02
-   > 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu…
-2. **[univzy/whatsrust](https://github.com/univzy/whatsrust)** — ⭐ 112 · 92.7/day · Rust · since 2026-12-01
-   > WhatsRust is an async Rust library for the WhatsApp Web multi-device protocol
+1. **[Mysticwarlockbay/ai-telegram-business-bot-n8n-resocket](https://github.com/Mysticwarlockbay/ai-telegram-business-bot-n8n-resocket)** — ⭐ 57 · 53.6/day · — · since 2026-12-02
+   > Production n8n AI Telegram bot — dual-AI fallback, multi-modal (text/voice/image), lead qualification & self-healing reliability. Case…
 
 ## Wildcard — adjacent leverage
 
-_Nothing new this run._
+1. **[renjiegod/godbot](https://github.com/renjiegod/godbot)** — ⭐ 171 · 13.3/day · JavaScript · since 2026-11-21
+   > Run Claude Code, Codex, Antigravity, and DSH as one team. Delegate tasks, review results, and take over native agent sessions.
+2. **[lokutor-ai/oido](https://github.com/lokutor-ai/oido)** — ⭐ 150 · 2.3/day · C · since 2026-09-30
+   > Oído: open-vocabulary speech recognition on a $5 ESP32-S3, faster than real time. No cloud, no NPU. English + Spanish.
 
 ## Ads & paid growth
 
@@ -64,19 +65,19 @@ _Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[long-craft-data/opus-clip-pro-2026](https://github.com/long-craft-data/opus-clip-pro-2026)** — ⭐ 307 · 75.0/day · Rust · since 2026-11-28
-   > Opus Clip Pro 2026 for Windows 10/11. Turns long videos into short clips by finding highlights, reframing them for vertical formats and…
-2. **[lumtekvn/lumreels](https://github.com/lumtekvn/lumreels)** — ⭐ 313 · 62.9/day · JavaScript · since 2026-11-27
-   > Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice…
-3. **[PhysicalDesign26/creative-video-adobe-cc-v4-universal-fabaven](https://github.com/PhysicalDesign26/creative-video-adobe-cc-v4-universal-fabaven)** — ⭐ 178 · 35.4/day · HTML · since 2026-11-27
-   > Builds consistent Adobe CC video projects across versions with a universal setup.
+1. **[erentufekli/premiere-pro-for-windows](https://github.com/erentufekli/premiere-pro-for-windows)** — ⭐ 177 · 28.4/day · HTML · since 2026-11-27
+   > Premiere Pro For Windows delivers professional video editing tools for Windows.
+2. **[lerdyaamin/premiere-pro-for-windows-basic](https://github.com/lerdyaamin/premiere-pro-for-windows-basic)** — ⭐ 175 · 28.1/day · HTML · since 2026-11-27
+   > Edit video timelines and manage projects on Windows with this build.
+3. **[minaboshra933-stack/capcut-pro-lebelin-video-editor](https://github.com/minaboshra933-stack/capcut-pro-lebelin-video-editor)** — ⭐ 174 · 27.9/day · HTML · since 2026-11-27
+   > Capcut Pro Lebelin delivers a streamlined editing workspace for structured video projects.
 
 🌱 **Rising fast** — small repos gaining stars (7d)
 
-4. **[Xiangyu-CAS/ReaCut](https://github.com/Xiangyu-CAS/ReaCut)** — ⭐ 181 · 📈 +24⭐/7d · TypeScript · since 2026-10-13
-   > Open-source AI video editor, a CapCut alternative, built with REA
-5. **[arpitakatagal007/davinci-resolve-cedaven-color-studio](https://github.com/arpitakatagal007/davinci-resolve-cedaven-color-studio)** — ⭐ 179 · 📈 179⭐ in 5d · HTML · since 2026-11-27
-   > Cedaven color tools for DaVinci Resolve — studio-tuned, built for precise grading workflows.
+4. **[cporter202/tiktok-instagram-scraping-apis](https://github.com/cporter202/tiktok-instagram-scraping-apis)** — ⭐ 163 · 📈 +18⭐/7d · — · since 2026-10-08
+   > A mega collection of 839 TikTok & Instagram scraping APIs: viral videos, reels, hashtags, trends, profiles, comments. Research viral…
+5. **[azzeddinemaadane3-eng/after-effects-nodemar-motion-design](https://github.com/azzeddinemaadane3-eng/after-effects-nodemar-motion-design)** — ⭐ 174 · 📈 174⭐ in 6d · HTML · since 2026-11-27
+   > Build modular motion design workflows in After Effects with structured node-based composition.
 
 ## E-commerce & Shopify
 
@@ -84,8 +85,8 @@ _Nothing new this run._
 
 ## Brand systems & creative ops
 
-1. **[OrderG-X/dsh-design-studio](https://github.com/OrderG-X/dsh-design-studio)** — ⭐ 207 · 4.7/day · JavaScript · since 2026-10-19
-   > DSH 右侧栏 AI 设计工作台：100 套模板、46 套风格墙与 122 个真组件，点选即改、一键转代码 · AI design workbench for DeepSeek Harness (DSH): 100 templates, 46 try-on styles…
+1. **[xintu1314/screenbench](https://github.com/xintu1314/screenbench)** — ⭐ 203 · 62.2/day · HTML · since 2026-11-30
+   > Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.
 
 ---
 
