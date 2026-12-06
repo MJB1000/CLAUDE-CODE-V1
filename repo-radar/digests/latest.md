@@ -1,18 +1,19 @@
-# 🛰️ Repo Radar — 2026-12-05
+# 🛰️ Repo Radar — 2026-12-06
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
-_6 new · last 120d · ≥150⭐ · momentum + 7-day risers._
+_9 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[weavon/weavon](https://github.com/weavon/weavon)** — ⭐ 294 · 11.6/day · Rust · since 2026-11-09
-   > Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and…
+1. **[okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** — ⭐ 1,063 · 718.2/day · — · since 2026-12-04
+   > AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama…
+2. **[Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)** — ⭐ 4,849 · 43.1/day · JavaScript · since 2026-08-15
+   > Claude、Codex、反重力、Deepseek 最强逆向工具插件（无限五代） 求 Star 收藏 ⭐欢迎大家提交项目的改进
 
 ## Multimodal AI
 
-1. **[dkaraush/tinyasr](https://github.com/dkaraush/tinyasr)** — ⭐ 199 · 7.8/day · Rust · since 2026-11-09
-   > Rust library for running small Zipformer models, trained for speech recognition on device.
+_Nothing new this run._
 
 ## Marketing & analytics tech
 
@@ -24,15 +25,13 @@ _Nothing new this run._
 
 ## Self-development & productivity
 
-1. **[RizkiM4rtins66/mcdsp-fb-6500-v7](https://github.com/RizkiM4rtins66/mcdsp-fb-6500-v7)** — ⭐ 336 · 52.3/day · Rust · since 2026-11-28
-   > Mcdsp Fb 6500 V7 for Windows 10/11. Mixes and masters audio with a filter bank plugin, letting you shape frequencies across multiple bands…
+1. **[guruswarupa/PearUI](https://github.com/guruswarupa/PearUI)** — ⭐ 341 · 32.6/day · C# · since 2026-11-25
+   > The best of Mac, Linux and Windows, on your Windows PC.
 
 ## Claude & agent design craft
 
-1. **[openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts)** — ⭐ 1,004 · 55.7/day · TypeScript · since 2026-11-17
-   > Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design…
-2. **[ldjx7/multi-agent-account-manager](https://github.com/ldjx7/multi-agent-account-manager)** — ⭐ 520 · 31.0/day · Rust · since 2026-11-18
-   > _no description_
+1. **[danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking)** — ⭐ 1,500 · 96.7/day · HTML · since 2026-11-20
+   > Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.
 
 ## Community & social media management
 
@@ -44,12 +43,16 @@ _Nothing new this run._
 
 ## Meta inbox & omnichannel AI agents
 
-1. **[Horace-Maxwell/factpack](https://github.com/Horace-Maxwell/factpack)** — ⭐ 40 · 9.7/day · Python · since 2026-11-30
-   > 📰 Your personal daily news briefing agent. Reads 400+ sources overnight and sends one short, checked brief with links to your chat…
+_Nothing new this run._
 
 ## Wildcard — adjacent leverage
 
-_Nothing new this run._
+1. **[haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut)** — ⭐ 2,212 · 101.5/day · Python · since 2026-11-14
+   > AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the…
+2. **[ovis-sh/ovis](https://github.com/ovis-sh/ovis)** — ⭐ 2,334 · 29.4/day · TypeScript · since 2026-09-17
+   > Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them…
+3. **[openqodex/openqodex](https://github.com/openqodex/openqodex)** — ⭐ 1,498 · 23.1/day · TypeScript · since 2026-10-02
+   > Open source AI code review. A separate reviewer checks your change before you push, in Claude Code, Codex, Cursor, Cline and Goose. Reviews…
 
 ## Ads & paid growth
 
@@ -57,7 +60,10 @@ _Nothing new this run._
 
 ## Short-form video & content production
 
-_Nothing new this run._
+1. **[matheusmongarde/central](https://github.com/matheusmongarde/central)** — ⭐ 161 · 15.9/day · TypeScript · since 2026-11-25
+   > Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer…
+2. **[acasoq-web/BananaV](https://github.com/acasoq-web/BananaV)** — ⭐ 190 · 3.8/day · Rust · since 2026-10-17
+   > A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST…
 
 ## E-commerce & Shopify
 
