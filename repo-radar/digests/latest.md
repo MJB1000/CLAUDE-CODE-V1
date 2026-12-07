@@ -1,15 +1,12 @@
-# 🛰️ Repo Radar — 2026-12-06
+# 🛰️ Repo Radar — 2026-12-07
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
-_9 new · last 120d · ≥150⭐ · momentum + 7-day risers._
+_11 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** — ⭐ 1,063 · 718.2/day · — · since 2026-12-04
-   > AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama…
-2. **[Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)** — ⭐ 4,849 · 43.1/day · JavaScript · since 2026-08-15
-   > Claude、Codex、反重力、Deepseek 最强逆向工具插件（无限五代） 求 Star 收藏 ⭐欢迎大家提交项目的改进
+_Nothing new this run._
 
 ## Multimodal AI
 
@@ -17,7 +14,8 @@ _Nothing new this run._
 
 ## Marketing & analytics tech
 
-_Nothing new this run._
+1. **[daniela-dogan/jetbrains-upsource-2026](https://github.com/daniela-dogan/jetbrains-upsource-2026)** — ⭐ 158 · 49.2/day · Rust · since 2026-12-03
+   > Jetbrains Upsource 2026: code review and repository analytics platform for Windows 10/11, with branch-level review boards, Git and…
 
 ## Web/app dev stack
 
@@ -25,17 +23,22 @@ _Nothing new this run._
 
 ## Self-development & productivity
 
-1. **[guruswarupa/PearUI](https://github.com/guruswarupa/PearUI)** — ⭐ 341 · 32.6/day · C# · since 2026-11-25
-   > The best of Mac, Linux and Windows, on your Windows PC.
+1. **[Papeliz/Papeliz-App](https://github.com/Papeliz/Papeliz-App)** — ⭐ 188 · 16.3/day · TypeScript · since 2026-11-25
+   > Papeliz is a Free, Open-Source Markdown Editor for your Personal Knowledge Base, with a built-in AI Assistant and Workflow Templates for…
 
 ## Claude & agent design craft
 
-1. **[danielwh2/sprite-stacking](https://github.com/danielwh2/sprite-stacking)** — ⭐ 1,500 · 96.7/day · HTML · since 2026-11-20
-   > Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.
+1. **[apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts)** — ⭐ 531 · 16.1/day · HTML · since 2026-11-04
+   > 204 Muse Video prompts collected from X, each credited to its creator and linked to the original post. Searchable page, one file per…
+2. **[thetahealth/Health-Agent-Environment](https://github.com/thetahealth/Health-Agent-Environment)** — ⭐ 279 · 3.8/day · Python · since 2026-09-24
+   > HAEnv — synthetic longitudinal patients with code-derived gold, for evaluating health agents over time
 
 ## Community & social media management
 
-_Nothing new this run._
+1. **[Ahmedpan72/instagram-liker-bot-win](https://github.com/Ahmedpan72/instagram-liker-bot-win)** — ⭐ 160 · 37.7/day · Rust · since 2026-12-02
+   > Instagram Liker Bot: desktop automation liker tool for Windows 10/11, with hashtag targeting, auto-like scheduling, per-session like caps…
+2. **[Api-seA-ide31/facebook-bot-win](https://github.com/Api-seA-ide31/facebook-bot-win)** — ⭐ 157 · 37.1/day · Rust · since 2026-12-02
+   > Facebook Bot: desktop automation client for Windows 10/11, with Messenger auto-replies, scheduled posting, message templates and contact…
 
 ## Customer-service AI agents
 
@@ -47,23 +50,18 @@ _Nothing new this run._
 
 ## Wildcard — adjacent leverage
 
-1. **[haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut)** — ⭐ 2,212 · 101.5/day · Python · since 2026-11-14
-   > AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the…
-2. **[ovis-sh/ovis](https://github.com/ovis-sh/ovis)** — ⭐ 2,334 · 29.4/day · TypeScript · since 2026-09-17
-   > Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them…
-3. **[openqodex/openqodex](https://github.com/openqodex/openqodex)** — ⭐ 1,498 · 23.1/day · TypeScript · since 2026-10-02
-   > Open source AI code review. A separate reviewer checks your change before you push, in Claude Code, Codex, Cursor, Cline and Goose. Reviews…
+1. **[albertirgi/replica](https://github.com/albertirgi/replica)** — ⭐ 153 · 4.4/day · JavaScript · since 2026-11-02
+   > Rebuild any UI from a reference and prove it with a score. An Agent Skill for Claude Code and other coding agents: captures a site…
 
 ## Ads & paid growth
 
-_Nothing new this run._
+1. **[Gmedina24/facebook-clone-win](https://github.com/Gmedina24/facebook-clone-win)** — ⭐ 157 · 37.0/day · Rust · since 2026-12-02
+   > Facebook Clone: social networking desktop app for Windows 10/11, with news feed, friend requests, post likes and comment threads for…
 
 ## Short-form video & content production
 
-1. **[matheusmongarde/central](https://github.com/matheusmongarde/central)** — ⭐ 161 · 15.9/day · TypeScript · since 2026-11-25
-   > Sua empresa tocada por uma equipe de agentes de IA: redes sociais, vendas, estratégia e operação. 7 chefes, 38 skills em português, Buffer…
-2. **[acasoq-web/BananaV](https://github.com/acasoq-web/BananaV)** — ⭐ 190 · 3.8/day · Rust · since 2026-10-17
-   > A free and open-source video editor for Windows and Linux, written in Rust: a track-based timeline, effects at every level, OpenFX and VST…
+1. **[shiz81463/your-best-AIGC-end-to-end-Director](https://github.com/shiz81463/your-best-AIGC-end-to-end-Director)** — ⭐ 208 · 9.9/day · JavaScript · since 2026-11-16
+   > End-to-end AI vertical short-drama agent pipeline (Storyboard v6 + Yijing V2.0 Prompt Compiler + Jianying/CapCut Pro Draft & Frame-Level…
 
 ## E-commerce & Shopify
 
@@ -71,7 +69,10 @@ _Nothing new this run._
 
 ## Brand systems & creative ops
 
-_Nothing new this run._
+1. **[sarikaaslan/acdsee-ultimate-2026](https://github.com/sarikaaslan/acdsee-ultimate-2026)** — ⭐ 162 · 51.9/day · Rust · since 2026-12-04
+   > Acdsee Ultimate 2026: digital asset management and photo editor for Windows 10/11, with layered RAW editing, AI subject selection, batch…
+2. **[kuratlielia/uiarc](https://github.com/kuratlielia/uiarc)** — ⭐ 1,454 · 19.7/day · TypeScript · since 2026-09-24
+   > Arc Library: free, open source React components with calm motion. Copy the code or install with the shadcn CLI.
 
 ---
 
