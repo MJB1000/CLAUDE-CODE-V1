@@ -1,21 +1,33 @@
-# 🛰️ Repo Radar — 2026-12-07
+# 🛰️ Repo Radar — 2026-12-08
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
-_11 new · last 120d · ≥150⭐ · momentum + 7-day risers._
+_13 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-_Nothing new this run._
+1. **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** — ⭐ 13,140 · 2368.4/day · Rust · since 2026-12-02
+   > A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+2. **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** — ⭐ 4,974 · 430.3/day · Python · since 2026-11-26
+   > f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+3. **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** — ⭐ 6,619 · 316.3/day · Python · since 2026-11-17
+   > An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter…
+
+🌱 **Rising fast** — small repos gaining stars (7d)
+
+4. **[EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** — ⭐ 831 · 📈 831⭐ in 4d · Rust · since 2026-12-03
+   > Blender MCP, in Rust. 20x faster tool calls.
 
 ## Multimodal AI
 
-_Nothing new this run._
+1. **[MobiusQuant/MobiusDM-Console](https://github.com/MobiusQuant/MobiusDM-Console)** — ⭐ 264 · 33.4/day · Python · since 2026-11-30
+   > Open-Source Full-Web Raw K-Line Deep-Think Quant Research Workbench & Streaming API for MobiusDM-v2-Lite-4B
+2. **[Mohcen56/ytb-research-skills](https://github.com/Mohcen56/ytb-research-skills)** — ⭐ 157 · 7.9/day · Python · since 2026-11-18
+   > Claude Code / Antigravity skills for YouTube research: watch and break down videos, transcripts, channel analysis, outliers, hooks, scripts
 
 ## Marketing & analytics tech
 
-1. **[daniela-dogan/jetbrains-upsource-2026](https://github.com/daniela-dogan/jetbrains-upsource-2026)** — ⭐ 158 · 49.2/day · Rust · since 2026-12-03
-   > Jetbrains Upsource 2026: code review and repository analytics platform for Windows 10/11, with branch-level review boards, Git and…
+_Nothing new this run._
 
 ## Web/app dev stack
 
@@ -23,22 +35,21 @@ _Nothing new this run._
 
 ## Self-development & productivity
 
-1. **[Papeliz/Papeliz-App](https://github.com/Papeliz/Papeliz-App)** — ⭐ 188 · 16.3/day · TypeScript · since 2026-11-25
-   > Papeliz is a Free, Open-Source Markdown Editor for your Personal Knowledge Base, with a built-in AI Assistant and Workflow Templates for…
+1. **[genalyu/office-cursor](https://github.com/genalyu/office-cursor)** — ⭐ 415 · 24.3/day · Swift · since 2026-11-21
+   > Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.
 
 ## Claude & agent design craft
 
-1. **[apimodels/muse-video-prompts](https://github.com/apimodels/muse-video-prompts)** — ⭐ 531 · 16.1/day · HTML · since 2026-11-04
-   > 204 Muse Video prompts collected from X, each credited to its creator and linked to the original post. Searchable page, one file per…
-2. **[thetahealth/Health-Agent-Environment](https://github.com/thetahealth/Health-Agent-Environment)** — ⭐ 279 · 3.8/day · Python · since 2026-09-24
-   > HAEnv — synthetic longitudinal patients with code-derived gold, for evaluating health agents over time
+1. **[bookleme/bookleme](https://github.com/bookleme/bookleme)** — ⭐ 520 · 17.8/day · Python · since 2026-11-09
+   > 读了么（BookLeme）· 把一本书编译成 Agent Skill —— 双引擎 + 可插拔体裁插件 + 逐字忠实度回验
+2. **[Burns1028/moa-plus](https://github.com/Burns1028/moa-plus)** — ⭐ 509 · 13.9/day · TypeScript · since 2026-11-01
+   > DeepSeek Harness 的多智能体协作插件，支持智能体持续工作、共享知识、直接通信和独立审查。 Multi-agent collaboration for DeepSeek Harness: persistent agents, shared knowledge…
+3. **[lishize20040802-rgb/dsh-deep-ptc-mode](https://github.com/lishize20040802-rgb/dsh-deep-ptc-mode)** — ⭐ 117 · 2.8/day · JavaScript · since 2026-10-27
+   > Deep PTC for DeepSeek Harness: interruptible jobs, selectable shells, uncapped interactive cards, per-skill skill visibility, a task brief…
 
 ## Community & social media management
 
-1. **[Ahmedpan72/instagram-liker-bot-win](https://github.com/Ahmedpan72/instagram-liker-bot-win)** — ⭐ 160 · 37.7/day · Rust · since 2026-12-02
-   > Instagram Liker Bot: desktop automation liker tool for Windows 10/11, with hashtag targeting, auto-like scheduling, per-session like caps…
-2. **[Api-seA-ide31/facebook-bot-win](https://github.com/Api-seA-ide31/facebook-bot-win)** — ⭐ 157 · 37.1/day · Rust · since 2026-12-02
-   > Facebook Bot: desktop automation client for Windows 10/11, with Messenger auto-replies, scheduled posting, message templates and contact…
+_Nothing new this run._
 
 ## Customer-service AI agents
 
@@ -50,29 +61,26 @@ _Nothing new this run._
 
 ## Wildcard — adjacent leverage
 
-1. **[albertirgi/replica](https://github.com/albertirgi/replica)** — ⭐ 153 · 4.4/day · JavaScript · since 2026-11-02
-   > Rebuild any UI from a reference and prove it with a score. An Agent Skill for Claude Code and other coding agents: captures a site…
+1. **[sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid)** — ⭐ 1,735 · 24.9/day · Kotlin · since 2026-09-29
+   > Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and…
 
 ## Ads & paid growth
 
-1. **[Gmedina24/facebook-clone-win](https://github.com/Gmedina24/facebook-clone-win)** — ⭐ 157 · 37.0/day · Rust · since 2026-12-02
-   > Facebook Clone: social networking desktop app for Windows 10/11, with news feed, friend requests, post likes and comment threads for…
+_Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[shiz81463/your-best-AIGC-end-to-end-Director](https://github.com/shiz81463/your-best-AIGC-end-to-end-Director)** — ⭐ 208 · 9.9/day · JavaScript · since 2026-11-16
-   > End-to-end AI vertical short-drama agent pipeline (Storyboard v6 + Yijing V2.0 Prompt Compiler + Jianying/CapCut Pro Draft & Frame-Level…
+1. **[sakuraoxo-clio/weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills)** — ⭐ 351 · 135.6/day · TypeScript · since 2026-12-05
+   > 喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
 
 ## E-commerce & Shopify
 
-_Nothing new this run._
+1. **[cporter202/ecommerce-intelligence-apis](https://github.com/cporter202/ecommerce-intelligence-apis)** — ⭐ 153 · 1.5/day · JavaScript · since 2026-08-26
+   > A curated directory of ecommerce intelligence APIs for products, prices, reviews, sellers, and marketplaces.
 
 ## Brand systems & creative ops
 
-1. **[sarikaaslan/acdsee-ultimate-2026](https://github.com/sarikaaslan/acdsee-ultimate-2026)** — ⭐ 162 · 51.9/day · Rust · since 2026-12-04
-   > Acdsee Ultimate 2026: digital asset management and photo editor for Windows 10/11, with layered RAW editing, AI subject selection, batch…
-2. **[kuratlielia/uiarc](https://github.com/kuratlielia/uiarc)** — ⭐ 1,454 · 19.7/day · TypeScript · since 2026-09-24
-   > Arc Library: free, open source React components with calm motion. Copy the code or install with the shadcn CLI.
+_Nothing new this run._
 
 ---
 
