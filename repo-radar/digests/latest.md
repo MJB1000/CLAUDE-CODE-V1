@@ -1,29 +1,24 @@
-# 🛰️ Repo Radar — 2026-12-08
+# 🛰️ Repo Radar — 2026-12-09
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
-_13 new · last 120d · ≥150⭐ · momentum + 7-day risers._
+_10 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** — ⭐ 13,140 · 2368.4/day · Rust · since 2026-12-02
-   > A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
-2. **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** — ⭐ 4,974 · 430.3/day · Python · since 2026-11-26
-   > f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
-3. **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** — ⭐ 6,619 · 316.3/day · Python · since 2026-11-17
-   > An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter…
-
-🌱 **Rising fast** — small repos gaining stars (7d)
-
-4. **[EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** — ⭐ 831 · 📈 831⭐ in 4d · Rust · since 2026-12-03
-   > Blender MCP, in Rust. 20x faster tool calls.
+1. **[liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse)** — ⭐ 814 · 368.9/day · — · since 2026-12-07
+   > AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let…
+2. **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** — ⭐ 5,677 · 359.4/day · JavaScript · since 2026-11-23
+   > 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
+3. **[QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh)** — ⭐ 946 · 334.0/day · Rust · since 2026-12-06
+   > Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
 
 ## Multimodal AI
 
-1. **[MobiusQuant/MobiusDM-Console](https://github.com/MobiusQuant/MobiusDM-Console)** — ⭐ 264 · 33.4/day · Python · since 2026-11-30
-   > Open-Source Full-Web Raw K-Line Deep-Think Quant Research Workbench & Streaming API for MobiusDM-v2-Lite-4B
-2. **[Mohcen56/ytb-research-skills](https://github.com/Mohcen56/ytb-research-skills)** — ⭐ 157 · 7.9/day · Python · since 2026-11-18
-   > Claude Code / Antigravity skills for YouTube research: watch and break down videos, transcripts, channel analysis, outliers, hooks, scripts
+1. **[TIGER-AI-Lab/LongBanana](https://github.com/TIGER-AI-Lab/LongBanana)** — ⭐ 322 · 8.8/day · Python · since 2026-11-02
+   > LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis
+2. **[asispan/reev](https://github.com/asispan/reev)** — ⭐ 223 · 5.9/day · Kotlin · since 2026-11-01
+   > Say it. Reev types it. Open-source Android keyboard with push-to-talk dictation: on-device NVIDIA Parakeet or ElevenLabs / Cartesia /…
 
 ## Marketing & analytics tech
 
@@ -35,17 +30,12 @@ _Nothing new this run._
 
 ## Self-development & productivity
 
-1. **[genalyu/office-cursor](https://github.com/genalyu/office-cursor)** — ⭐ 415 · 24.3/day · Swift · since 2026-11-21
-   > Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.
+_Nothing new this run._
 
 ## Claude & agent design craft
 
-1. **[bookleme/bookleme](https://github.com/bookleme/bookleme)** — ⭐ 520 · 17.8/day · Python · since 2026-11-09
-   > 读了么（BookLeme）· 把一本书编译成 Agent Skill —— 双引擎 + 可插拔体裁插件 + 逐字忠实度回验
-2. **[Burns1028/moa-plus](https://github.com/Burns1028/moa-plus)** — ⭐ 509 · 13.9/day · TypeScript · since 2026-11-01
-   > DeepSeek Harness 的多智能体协作插件，支持智能体持续工作、共享知识、直接通信和独立审查。 Multi-agent collaboration for DeepSeek Harness: persistent agents, shared knowledge…
-3. **[lishize20040802-rgb/dsh-deep-ptc-mode](https://github.com/lishize20040802-rgb/dsh-deep-ptc-mode)** — ⭐ 117 · 2.8/day · JavaScript · since 2026-10-27
-   > Deep PTC for DeepSeek Harness: interruptible jobs, selectable shells, uncapped interactive cards, per-skill skill visibility, a task brief…
+1. **[MassLab-SII/Harness2](https://github.com/MassLab-SII/Harness2)** — ⭐ 170 · 19.3/day · Python · since 2026-11-30
+   > Harness Tax for GUI Agents — Harness², the first configurable, composable framework for cross-harness evaluation of desktop GUI agents (126…
 
 ## Community & social media management
 
@@ -57,12 +47,15 @@ _Nothing new this run._
 
 ## Meta inbox & omnichannel AI agents
 
-_Nothing new this run._
+1. **[mocasus/relay-hub](https://github.com/mocasus/relay-hub)** — ⭐ 338 · 125.8/day · TypeScript · since 2026-12-06
+   > Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord
 
 ## Wildcard — adjacent leverage
 
-1. **[sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid)** — ⭐ 1,735 · 24.9/day · Kotlin · since 2026-09-29
-   > Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and…
+1. **[mainplane-ai/mainplane](https://github.com/mainplane-ai/mainplane)** — ⭐ 1,032 · 11.5/day · Go · since 2026-09-10
+   > Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access…
+2. **[gluztm/dsh-chief](https://github.com/gluztm/dsh-chief)** — ⭐ 152 · 6.1/day · JavaScript · since 2026-11-14
+   > DeepSeek Harness (DSH) safety gate & sidekick: 0-byte in plain chats, hard pre-execute walls, L0 advisor, blocker dock, Quote-to-Steer…
 
 ## Ads & paid growth
 
@@ -70,13 +63,12 @@ _Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[sakuraoxo-clio/weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills)** — ⭐ 351 · 135.6/day · TypeScript · since 2026-12-05
-   > 喂鱼的 AI 剪辑 Skills，单月涨粉6w：人后大字 + 圆窗关系图（Claude Code / Codex），个人免费，禁止商用 CC BY-NC-SA 4.0
+1. **[alisadiq-ai/favstash-ai-video-editing-skills](https://github.com/alisadiq-ai/favstash-ai-video-editing-skills)** — ⭐ 154 · 1.7/day · JavaScript · since 2026-09-10
+   > AI video editing skills for Claude Code and Codex: Reels, TikToks, Shorts and YouTube explainers in 99 film looks, watched live in FavStash…
 
 ## E-commerce & Shopify
 
-1. **[cporter202/ecommerce-intelligence-apis](https://github.com/cporter202/ecommerce-intelligence-apis)** — ⭐ 153 · 1.5/day · JavaScript · since 2026-08-26
-   > A curated directory of ecommerce intelligence APIs for products, prices, reviews, sellers, and marketplaces.
+_Nothing new this run._
 
 ## Brand systems & creative ops
 
