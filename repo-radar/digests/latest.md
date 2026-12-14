@@ -1,4 +1,4 @@
-# 🛰️ Repo Radar — 2026-12-13
+# 🛰️ Repo Radar — 2026-12-14
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
@@ -6,19 +6,15 @@ _10 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[gogoymh/ontology-anything](https://github.com/gogoymh/ontology-anything)** — ⭐ 438 · 60.5/day · Rust · since 2026-12-06
-   > Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust…
-2. **[yzsind/wodenbase](https://github.com/yzsind/wodenbase)** — ⭐ 274 · 10.4/day · Rust · since 2026-11-16
-   > A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.
-3. **[robot-agent-exploration/rax](https://github.com/robot-agent-exploration/rax)** — ⭐ 443 · 7.3/day · — · since 2026-10-13
-   > RAX: open-source harness where coding agents act as robot-use agents (RUA) and self-improve through online exploration.
+1. **[future-agi/omega](https://github.com/future-agi/omega)** — ⭐ 163 · 39.8/day · TypeScript · since 2026-12-10
+   > Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)
 
 ## Multimodal AI
 
-1. **[MassLab-SII/WorldAAKit](https://github.com/MassLab-SII/WorldAAKit)** — ⭐ 185 · 35.9/day · Python · since 2026-12-08
-   > WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and…
-2. **[AetherLabsAI/GameAnything](https://github.com/AetherLabsAI/GameAnything)** — ⭐ 233 · 11.9/day · Python · since 2026-11-23
-   > Turn anything your like (photos, videos, novels, films, memories) into worlds you can play in games you love. Coding agents (Claude Code…
+1. **[clipy-recorder/video-to-markdown](https://github.com/clipy-recorder/video-to-markdown)** — ⭐ 259 · 32.3/day · Shell · since 2026-12-06
+   > Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no…
+2. **[clipy-recorder/claude-watch-video](https://github.com/clipy-recorder/claude-watch-video)** — ⭐ 249 · 31.0/day · PowerShell · since 2026-12-06
+   > Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps…
 
 ## Marketing & analytics tech
 
@@ -34,10 +30,12 @@ _Nothing new this run._
 
 ## Claude & agent design craft
 
-1. **[hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock)** — ⭐ 595 · 485.0/day · Python · since 2026-12-12
-   > GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app…
-2. **[mirabase/mirabase](https://github.com/mirabase/mirabase)** — ⭐ 158 · 26.4/day · TypeScript · since 2026-12-07
-   > Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise…
+1. **[Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)** — ⭐ 512 · 269.5/day · Python · since 2026-12-12
+   > Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE…
+2. **[O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering)** — ⭐ 573 · 164.0/day · Python · since 2026-12-10
+   > A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with…
+3. **[mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept)** — ⭐ 953 · 157.3/day · Python · since 2026-12-08
+   > Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture…
 
 ## Community & social media management
 
@@ -53,8 +51,12 @@ _Nothing new this run._
 
 ## Wildcard — adjacent leverage
 
-1. **[codeWithNitish01/OpenUltron](https://github.com/codeWithNitish01/OpenUltron)** — ⭐ 172 · 11.4/day · Python · since 2026-11-28
-   > Your own voice AI assistant ("Ultron") for your PC, for $0: offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama…
+1. **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** — ⭐ 3,110 · 260.8/day · C · since 2026-12-02
+   > 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
+2. **[Syfyivan/douli-esp32](https://github.com/Syfyivan/douli-esp32)** — ⭐ 201 · 3.5/day · JavaScript · since 2026-10-17
+   > 豆梨是一只基于 ESP32-S3 的实体电子宠物。喊一声「你好豆梨」就能和它说话，配套后台负责对话和长期记忆。
+3. **[jsmastery-pro/jsm-hq](https://github.com/jsmastery-pro/jsm-hq)** — ⭐ 150 · 2.4/day · TypeScript · since 2026-10-13
+   > _no description_
 
 ## Ads & paid growth
 
@@ -62,10 +64,8 @@ _Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[PopostAI/popost](https://github.com/PopostAI/popost)** — ⭐ 175 · 7.3/day · HTML · since 2026-11-19
-   > Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable…
-2. **[wj-sidiss/vidarc](https://github.com/wj-sidiss/vidarc)** — ⭐ 284 · 4.8/day · JavaScript · since 2026-10-14
-   > Vidarc — konudan bitmiş videoya
+1. **[wyzowl/sfx-kit](https://github.com/wyzowl/sfx-kit)** — ⭐ 192 · 3.4/day · — · since 2026-10-19
+   > 320 original sound effects for videos, animations and interfaces, with the data AI tools need to choose, place and mix each one. CC0.
 
 ## E-commerce & Shopify
 
