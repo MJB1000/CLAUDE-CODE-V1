@@ -1,18 +1,27 @@
-# 🛰️ Repo Radar — 2026-12-20
+# 🛰️ Repo Radar — 2026-12-21
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
-_16 new · last 120d · ≥150⭐ · momentum + 7-day risers._
+_15 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[commithillproxy/arturia-augmented-voices](https://github.com/commithillproxy/arturia-augmented-voices)** — ⭐ 392 · 96.5/day · Rust · since 2026-12-15
-   > Blends sampled vocal recordings with synthesized layers and morphs between them in the Windows plugin Arturia Augmented Voices.
+1. **[the-shop/mitnc](https://github.com/the-shop/mitnc)** — ⭐ 12,308 · 8351.9/day · — · since 2026-12-19
+   > MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+2. **[rustyardorg/rustyard](https://github.com/rustyardorg/rustyard)** — ⭐ 898 · 138.6/day · Rust · since 2026-12-14
+   > Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
+3. **[chen9965/shift](https://github.com/chen9965/shift)** — ⭐ 1,392 · 68.6/day · JavaScript · since 2026-11-30
+   > Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI…
+
+🌱 **Rising fast** — small repos gaining stars (7d)
+
+4. **[corpdock-ai/corpdock](https://github.com/corpdock-ai/corpdock)** — ⭐ 355 · 📈 355⭐ in 11d · TypeScript · since 2026-12-09
+   > CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted…
 
 ## Multimodal AI
 
-1. **[TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive)** — ⭐ 155 · 38.0/day · Python · since 2026-12-15
-   > A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm…
+1. **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** — ⭐ 840 · 731.9/day · TypeScript · since 2026-12-19
+   > Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources…
 
 ## Marketing & analytics tech
 
@@ -20,22 +29,21 @@ _Nothing new this run._
 
 ## Web/app dev stack
 
-1. **[ds-spec/detent-ui](https://github.com/ds-spec/detent-ui)** — ⭐ 151 · 2.6/day · TypeScript · since 2026-10-23
-   > React components, blocks and templates for AI products: prompt box, model picker, voice note, agent diff review, charts and full agent…
-2. **[doddiskula/gauge-ui](https://github.com/doddiskula/gauge-ui)** — ⭐ 201 · 2.4/day · TypeScript · since 2026-09-27
-   > Composable SVG gauges for React, distributed as a shadcn registry.
+_Nothing new this run._
 
 ## Self-development & productivity
 
-1. **[yahorbarkouski/bodylang](https://github.com/yahorbarkouski/bodylang)** — ⭐ 156 · 3.7/day · TypeScript · since 2026-11-07
-   > A 3D body that shows what is happening inside you. Tell it what you ate or did or ask it anything, and a minute-by-minute physiology model…
+1. **[jackwener/Kaze](https://github.com/jackwener/Kaze)** — ⭐ 401 · 6.9/day · JavaScript · since 2026-10-23
+   > A calm, quick browser for macOS, with an agent that works in your tabs.
 
 ## Claude & agent design craft
 
-1. **[ssesweb/local-mcp](https://github.com/ssesweb/local-mcp)** — ⭐ 431 · 25.6/day · JavaScript · since 2026-12-03
-   > LocalMCP - Zero-server multi-agent orchestration across 67+ AI engines & local system MCP runtime with smart tunneling
-2. **[AgriciDaniel/prompting-master-brain](https://github.com/AgriciDaniel/prompting-master-brain)** — ⭐ 148 · 15.8/day · Python · since 2026-12-10
-   > Free prompt engineering brain for Claude, Gemini & ChatGPT/Codex. Source-cited playbooks, prompt templates, migration checklists, debugging…
+1. **[getcheap-dev/get-cheap-claude](https://github.com/getcheap-dev/get-cheap-claude)** — ⭐ 529 · 85.4/day · Astro · since 2026-12-14
+   > Claude API 中转测评｜AI中转站分组对比
+2. **[hg552/magpie-armor](https://github.com/hg552/magpie-armor)** — ⭐ 696 · 65.2/day · JavaScript · since 2026-12-10
+   > Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode
+3. **[hridaya423/kelvin](https://github.com/hridaya423/kelvin)** — ⭐ 685 · 39.7/day · Rust · since 2026-12-03
+   > PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI…
 
 ## Community & social media management
 
@@ -43,20 +51,18 @@ _Nothing new this run._
 
 ## Customer-service AI agents
 
-_Nothing new this run._
+1. **[vahmoh/Veda](https://github.com/vahmoh/Veda)** — ⭐ 166 · 2.1/day · Rust · since 2026-10-03
+   > The Agentic-Native Operating System
 
 ## Meta inbox & omnichannel AI agents
 
-_Nothing new this run._
+1. **[JerryXiong/agy-bot](https://github.com/JerryXiong/agy-bot)** — ⭐ 50 · 2.7/day · JavaScript · since 2026-12-02
+   > Native macOS, iPhone & Web AI messenger for Google AI subscribers — Grok-style UX, Gemini via 100% compliant Official ACP, and the…
 
 ## Wildcard — adjacent leverage
 
-1. **[AryaBandhu/jiwa](https://github.com/AryaBandhu/jiwa)** — ⭐ 249 · 105.2/day · JavaScript · since 2026-12-17
-   > Jiwa: a hands-free voice assistant for Windows and Mac. Say "Hey Jiwa" in Hindi, English or Hinglish, and it sees your screen and does the…
-2. **[zhbozkurt/toon-boom-harmony-24-advanced](https://github.com/zhbozkurt/toon-boom-harmony-24-advanced)** — ⭐ 395 · 96.7/day · Rust · since 2026-12-15
-   > Toon Boom Animation's Harmony 24 Advanced provides 2D rigging and frame-by-frame animation for studios, with deformation rigs and bitmap…
-3. **[yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser)** — ⭐ 231 · 4.2/day · Python · since 2026-10-25
-   > Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude…
+1. **[LarryWg/freedive](https://github.com/LarryWg/freedive)** — ⭐ 222 · 46.7/day · Kotlin · since 2026-12-16
+   > An open-source Skydive alternative for Android.
 
 ## Ads & paid growth
 
@@ -64,24 +70,16 @@ _Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[Codjua59/vmix-hd](https://github.com/Codjua59/vmix-hd)** — ⭐ 395 · 97.2/day · Rust · since 2026-12-15
-   > Vmix HD is a live production and streaming suite for Windows, built for multi-camera switching with real-time video mixing and built-in…
-2. **[High-old-link/clip-studio-tabmate](https://github.com/High-old-link/clip-studio-tabmate)** — ⭐ 396 · 97.1/day · Rust · since 2026-12-15
-   > For digital illustrators using pen displays, Clip Studio Tabmate is the Windows shortcut remote that maps brush, zoom, and undo controls to…
-3. **[Chetanm51/prodad-mercalli-v6](https://github.com/Chetanm51/prodad-mercalli-v6)** — ⭐ 393 · 97.0/day · Rust · since 2026-12-15
-   > Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Prodad Mercalli V6.
-
-🌱 **Rising fast** — small repos gaining stars (7d)
-
-4. **[Bradley-bozkurt203/magix-vegas-pro-22-edit](https://github.com/Bradley-bozkurt203/magix-vegas-pro-22-edit)** — ⭐ 390 · 📈 390⭐ in 4d · Rust · since 2026-12-15
-   > Edits and color grades timeline video with HDR support on Windows in Magix Vegas Pro 22 Edit.
-5. **[idebud1139/grass-valley-edius-x-workgroup](https://github.com/idebud1139/grass-valley-edius-x-workgroup)** — ⭐ 390 · 📈 390⭐ in 4d · Rust · since 2026-12-15
-   > For broadcast editors, Grass Valley Edius X Workgroup is the Windows NLE that handles multicam editing, proxy workflows, and shared project…
+1. **[Davidmittal/genarts-sapphire](https://github.com/Davidmittal/genarts-sapphire)** — ⭐ 392 · 77.3/day · Rust · since 2026-12-15
+   > Genarts Sapphire is a visual effects plugin suite that adds lens flares, glows, and stylized transitions to compositing and editing…
+2. **[zhosix/LiquidGlassHelper](https://github.com/zhosix/LiquidGlassHelper)** — ⭐ 204 · 48.4/day · Objective-C · since 2026-12-16
+   > 液态玻璃助手：直板 iPhone 数据层开启微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 液态玻璃界面，不注入、不重签、不越狱。Liquid Glass enabler for WeChat, QQ, X, Weibo, Taobao…
+3. **[Argupta99/creative-code-reels](https://github.com/Argupta99/creative-code-reels)** — ⭐ 198 · 31.8/day · HTML · since 2026-12-14
+   > Creativity and Learning
 
 ## E-commerce & Shopify
 
-1. **[gonzalezguo1987/zynewave-podium-4](https://github.com/gonzalezguo1987/zynewave-podium-4)** — ⭐ 386 · 95.4/day · Rust · since 2026-12-15
-   > For audio engineers arranging multitrack sessions, Zynewave Podium 4 is the Windows DAW that combines a modular mixer with integrated…
+_Nothing new this run._
 
 ## Brand systems & creative ops
 
