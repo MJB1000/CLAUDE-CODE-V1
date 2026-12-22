@@ -1,4 +1,4 @@
-# 🛰️ Repo Radar — 2026-12-21
+# 🛰️ Repo Radar — 2026-12-22
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
@@ -6,22 +6,17 @@ _15 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[the-shop/mitnc](https://github.com/the-shop/mitnc)** — ⭐ 12,308 · 8351.9/day · — · since 2026-12-19
-   > MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
-2. **[rustyardorg/rustyard](https://github.com/rustyardorg/rustyard)** — ⭐ 898 · 138.6/day · Rust · since 2026-12-14
-   > Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.
-3. **[chen9965/shift](https://github.com/chen9965/shift)** — ⭐ 1,392 · 68.6/day · JavaScript · since 2026-11-30
-   > Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI…
-
-🌱 **Rising fast** — small repos gaining stars (7d)
-
-4. **[corpdock-ai/corpdock](https://github.com/corpdock-ai/corpdock)** — ⭐ 355 · 📈 355⭐ in 11d · TypeScript · since 2026-12-09
-   > CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted…
+1. **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** — ⭐ 5,010 · 746.1/day · Rust · since 2026-12-15
+   > Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any…
+2. **[Ikaleio/dubias](https://github.com/Ikaleio/dubias)** — ⭐ 6,325 · 63.6/day · TypeScript · since 2026-09-13
+   > Model fingerprint detection with a shared Web and Bun CLI reference bank
+3. **[igorsyrbu/openboard](https://github.com/igorsyrbu/openboard)** — ⭐ 1,062 · 58.6/day · Rust · since 2026-12-04
+   > A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.
 
 ## Multimodal AI
 
-1. **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** — ⭐ 840 · 731.9/day · TypeScript · since 2026-12-19
-   > Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources…
+1. **[AlibabaResearch/SparkDiffusion](https://github.com/AlibabaResearch/SparkDiffusion)** — ⭐ 396 · 80.5/day · Python · since 2026-12-17
+   > Unified acceleration for video and streaming audio-visual generation. SparkDiffusion: RoLA × CrossDistill × FP8, up to 265× on Wan…
 
 ## Marketing & analytics tech
 
@@ -33,17 +28,19 @@ _Nothing new this run._
 
 ## Self-development & productivity
 
-1. **[jackwener/Kaze](https://github.com/jackwener/Kaze)** — ⭐ 401 · 6.9/day · JavaScript · since 2026-10-23
-   > A calm, quick browser for macOS, with an agent that works in your tabs.
+1. **[qybaihe/botark](https://github.com/qybaihe/botark)** — ⭐ 413 · 8.5/day · TypeScript · since 2026-11-03
+   > All your personal AI agents (Grok Bot, ChatGPT Dot, Meta Muse, Hark & Hermes) in one native macOS & Windows workspace.
+2. **[saksham10arora-dotcom/ecx](https://github.com/saksham10arora-dotcom/ecx)** — ⭐ 153 · 2.8/day · Python · since 2026-10-28
+   > One memory for every coding agent you use: Claude Code, Codex, Cursor, Antigravity, OpenCode. Plus a danger guard, notes search and phone…
 
 ## Claude & agent design craft
 
-1. **[getcheap-dev/get-cheap-claude](https://github.com/getcheap-dev/get-cheap-claude)** — ⭐ 529 · 85.4/day · Astro · since 2026-12-14
-   > Claude API 中转测评｜AI中转站分组对比
-2. **[hg552/magpie-armor](https://github.com/hg552/magpie-armor)** — ⭐ 696 · 65.2/day · JavaScript · since 2026-12-10
-   > Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode
-3. **[hridaya423/kelvin](https://github.com/hridaya423/kelvin)** — ⭐ 685 · 39.7/day · Rust · since 2026-12-03
-   > PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI…
+1. **[PostHog/tastelab](https://github.com/PostHog/tastelab)** — ⭐ 649 · 49.5/day · Rust · since 2026-12-09
+   > Interactive design, motion, and UI copy calibration server for humans and AI coding agents
+2. **[abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill)** — ⭐ 1,638 · 26.1/day · Shell · since 2026-10-20
+   > A Claude Code skill for clean, honest dashboard UI: KPI tiles, charts, date pickers, ranked lists, states, layouts and a screenshot QA…
+3. **[lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents)** — ⭐ 442 · 16.7/day · Lean · since 2026-11-25
+   > Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)
 
 ## Community & social media management
 
@@ -51,18 +48,18 @@ _Nothing new this run._
 
 ## Customer-service AI agents
 
-1. **[vahmoh/Veda](https://github.com/vahmoh/Veda)** — ⭐ 166 · 2.1/day · Rust · since 2026-10-03
-   > The Agentic-Native Operating System
+_Nothing new this run._
 
 ## Meta inbox & omnichannel AI agents
 
-1. **[JerryXiong/agy-bot](https://github.com/JerryXiong/agy-bot)** — ⭐ 50 · 2.7/day · JavaScript · since 2026-12-02
-   > Native macOS, iPhone & Web AI messenger for Google AI subscribers — Grok-style UX, Gemini via 100% compliant Official ACP, and the…
+_Nothing new this run._
 
 ## Wildcard — adjacent leverage
 
-1. **[LarryWg/freedive](https://github.com/LarryWg/freedive)** — ⭐ 222 · 46.7/day · Kotlin · since 2026-12-16
-   > An open-source Skydive alternative for Android.
+1. **[ThinkFlowLab/openSkydive](https://github.com/ThinkFlowLab/openSkydive)** — ⭐ 220 · 35.4/day · Python · since 2026-12-15
+   > Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.
+2. **[majorminorlabs/hermes-voice](https://github.com/majorminorlabs/hermes-voice)** — ⭐ 960 · 20.5/day · Python · since 2026-11-05
+   > Talk to a Hermes Agent profile through Home Assistant Assist
 
 ## Ads & paid growth
 
@@ -70,16 +67,17 @@ _Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[Davidmittal/genarts-sapphire](https://github.com/Davidmittal/genarts-sapphire)** — ⭐ 392 · 77.3/day · Rust · since 2026-12-15
-   > Genarts Sapphire is a visual effects plugin suite that adds lens flares, glows, and stylized transitions to compositing and editing…
-2. **[zhosix/LiquidGlassHelper](https://github.com/zhosix/LiquidGlassHelper)** — ⭐ 204 · 48.4/day · Objective-C · since 2026-12-16
-   > 液态玻璃助手：直板 iPhone 数据层开启微信、QQ、X、微博、淘宝、小红书、哔哩哔哩、大众点评、TikTok 液态玻璃界面，不注入、不重签、不越狱。Liquid Glass enabler for WeChat, QQ, X, Weibo, Taobao…
-3. **[Argupta99/creative-code-reels](https://github.com/Argupta99/creative-code-reels)** — ⭐ 198 · 31.8/day · HTML · since 2026-12-14
-   > Creativity and Learning
+1. **[gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio)** — ⭐ 398 · 94.2/day · Shell · since 2026-12-17
+   > All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.
+2. **[beward3/corel-videostudio-ultimate-2025](https://github.com/beward3/corel-videostudio-ultimate-2025)** — ⭐ 392 · 63.4/day · Rust · since 2026-12-15
+   > Edits 4K multicam footage with titles, transitions and color grading, then exports to disc or device in Corel VideoStudio Ultimate 2025.
+3. **[jakeb144/reel-watcher](https://github.com/jakeb144/reel-watcher)** — ⭐ 152 · 1.9/day · Python · since 2026-10-02
+   > Local Apple Silicon pipeline that watches saved Instagram reels with MLX VLMs, Apple Vision OCR, and mlx-whisper, turning them into…
 
 ## E-commerce & Shopify
 
-_Nothing new this run._
+1. **[huifer/affiliate-to-cross-border-ecommerce](https://github.com/huifer/affiliate-to-cross-border-ecommerce)** — ⭐ 162 · 100.6/day · — · since 2026-12-20
+   > 从联盟营销到跨境独立站：一人公司全球化电商行动教程（00-06）
 
 ## Brand systems & creative ops
 
