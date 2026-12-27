@@ -1,26 +1,29 @@
-# 🛰️ Repo Radar — 2026-12-26
+# 🛰️ Repo Radar — 2026-12-27
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
-_19 new · last 120d · ≥150⭐ · momentum + 7-day risers._
+_23 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[thom-heinrich/piratecontextprotocol](https://github.com/thom-heinrich/piratecontextprotocol)** — ⭐ 942 · 169.4/day · Python · since 2026-12-20
-   > A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin…
-2. **[Pomerado/pomerado](https://github.com/Pomerado/pomerado)** — ⭐ 1,887 · 23.2/day · TypeScript · since 2026-10-05
-   > YC F26. Turn any website into an API / MCP in minutes. Open source core integration minting harness. MIT.
-3. **[inclusionAI/AntOmniEvo](https://github.com/inclusionAI/AntOmniEvo)** — ⭐ 1,233 · 12.1/day · Python · since 2026-09-15
-   > An auto-evolution framework that optimizes anything — your 7×24 team of algorithm engineers.
+1. **[nugroho-jose/mcp-hub](https://github.com/nugroho-jose/mcp-hub)** — ⭐ 417 · 102.5/day · Rust · since 2026-12-22
+   > Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window.
+2. **[OksanaSolutions35/xinference](https://github.com/OksanaSolutions35/xinference)** — ⭐ 415 · 102.3/day · Rust · since 2026-12-22
+   > Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.
+3. **[malhotradarya/chatdev](https://github.com/malhotradarya/chatdev)** — ⭐ 417 · 101.9/day · Rust · since 2026-12-22
+   > Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain workflows and task decomposition for…
+
+🌱 **Rising fast** — small repos gaining stars (7d)
+
+4. **[Querycomm1tdeploy/weave-wandb](https://github.com/Querycomm1tdeploy/weave-wandb)** — ⭐ 413 · 📈 413⭐ in 4d · Rust · since 2026-12-22
+   > For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one…
+5. **[Mervew2003/langgraph](https://github.com/Mervew2003/langgraph)** — ⭐ 413 · 📈 413⭐ in 4d · Rust · since 2026-12-22
+   > Langgraph; stateful multi-agent orchestration framework for Python; cyclic graph workflows, checkpointed persistence and human-in-the-loop…
 
 ## Multimodal AI
 
-1. **[arkady7173/google-genkit](https://github.com/arkady7173/google-genkit)** — ⭐ 261 · 83.6/day · Rust · since 2026-12-22
-   > Google Genkit is an open source AI framework for building generative app flows. Supports TypeScript and Go SDKs, plugin model providers and…
-2. **[nodeloud87/marqo](https://github.com/nodeloud87/marqo)** — ⭐ 255 · 81.0/day · Rust · since 2026-12-22
-   > Marqo; open-source tensor search engine for vector and multimodal retrieval; hybrid keyword and embedding search, image-text indexing and…
-3. **[arbazsiddiqui/voxlock](https://github.com/arbazsiddiqui/voxlock)** — ⭐ 232 · 3.1/day · Python · since 2026-10-11
-   > The best performing voice isolator there is. Keeps the caller's voice and removes the other voices in the room before speech-to-text hears…
+1. **[sarang-cmd/lm-subs](https://github.com/sarang-cmd/lm-subs)** — ⭐ 202 · 3.2/day · JavaScript · since 2026-10-24
+   > Fast synchronized captions, multi-format transcripts (.srt/.vtt/.txt/.json), BYOK 12-provider speech-to-text failover, and encrypted Neon…
 
 ## Marketing & analytics tech
 
@@ -28,21 +31,38 @@ _Nothing new this run._
 
 ## Web/app dev stack
 
-_Nothing new this run._
+1. **[RinNguyens/vnlogos](https://github.com/RinNguyens/vnlogos)** — ⭐ 290 · 10.2/day · TypeScript · since 2026-11-28
+   > Vietnam logo and icon library: Vietnamese bank and brand logos, dishes and line icons of its provinces, plus tech and Web3 logos. SVG and…
 
 ## Self-development & productivity
 
-1. **[ConnorAILaurent/PawMuse](https://github.com/ConnorAILaurent/PawMuse)** — ⭐ 716 · 191.5/day · — · since 2026-12-22
-   > 🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web
+1. **[t3amch/ptc-windchill-13](https://github.com/t3amch/ptc-windchill-13)** — ⭐ 538 · 41.3/day · Rust · since 2026-12-14
+   > Ptc Windchill 13 is product lifecycle management software that lets engineering teams manage CAD documents and change workflows across a…
+2. **[devsmallbuild/notch](https://github.com/devsmallbuild/notch)** — ⭐ 540 · 38.9/day · Rust · since 2026-12-13
+   > Visualizes macOS-style notch interactions and live activity widgets at the top of the screen in the Windows utility Notch.
+3. **[GreyBuildStone693/kile](https://github.com/GreyBuildStone693/kile)** — ⭐ 537 · 38.5/day · Rust · since 2026-12-13
+   > Kile is a LaTeX editor for KDE on Windows. Includes syntax highlighting, integrated PDF preview, and project management.
+
+🌱 **Rising fast** — small repos gaining stars (7d)
+
+4. **[doganlei76/ventuz](https://github.com/doganlei76/ventuz)** — ⭐ 535 · 📈 535⭐ in 13d · Rust · since 2026-12-13
+   > Ventuz Technology makes the Ventuz real-time 3D presentation suite for Windows, used to build interactive broadcast graphics and live event…
+5. **[grigorydesai328/goodhertz-wow-control](https://github.com/grigorydesai328/goodhertz-wow-control)** — ⭐ 533 · 📈 533⭐ in 13d · Rust · since 2026-12-13
+   > Goodhertz Wow Control is a tape wow and flutter modulation plugin for Windows audio workstations. Includes three modulation modes, dual wow…
 
 ## Claude & agent design craft
 
-1. **[AFangTeam/TriBody-Agents](https://github.com/AFangTeam/TriBody-Agents)** — ⭐ 462 · 26.6/day · Python · since 2026-12-08
-   > Multi-agent cockpit and 3D orbit with automatic Antigravity quota and activity tracking. 三体多 Agent 监工台，自动同步反重力额度与忙闲。
-2. **[MakiLoop/hello-agent-memory](https://github.com/MakiLoop/hello-agent-memory)** — ⭐ 107 · 6.2/day · Python · since 2026-12-08
-   > 《AI 如何拥有记忆？Agent Memory：从认知原理到系统设计》—— 开源电子书：正文、手绘风格配图、PDF、在线阅读与配套实验
-3. **[ant-intl/BizAgentBench](https://github.com/ant-intl/BizAgentBench)** — ⭐ 445 · 6.1/day · Python · since 2026-10-14
-   > Deterministic multi-turn benchmark for long-horizon real-world business agents (789 policy docs, 601 tools, 50 tasks…
+1. **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** — ⭐ 1,610 · 109.5/day · Python · since 2026-12-12
+   > GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演
+2. **[shell-media478/steinberg-groove-agent-6](https://github.com/shell-media478/steinberg-groove-agent-6)** — ⭐ 526 · 40.4/day · Rust · since 2026-12-14
+   > Steinberg Groove Agent 6 is a drum workstation and beat production plugin for Windows. Supports acoustic and electronic kits, pattern…
+3. **[Datalogic5/anylogic](https://github.com/Datalogic5/anylogic)** — ⭐ 535 · 38.6/day · Rust · since 2026-12-13
+   > AnyLogic; multi-method simulation modelling for Windows desktop; agent-based, discrete event and system dynamics modelling, custom Java…
+
+🌱 **Rising fast** — small repos gaining stars (7d)
+
+4. **[Jing-semenov1994/netlogo](https://github.com/Jing-semenov1994/netlogo)** — ⭐ 532 · 📈 532⭐ in 13d · Rust · since 2026-12-13
+   > NetLogo is a multi-agent programmable modeling environment used to simulate complex systems and explore how individual behaviors produce…
 
 ## Community & social media management
 
@@ -58,12 +78,10 @@ _Nothing new this run._
 
 ## Wildcard — adjacent leverage
 
-1. **[RitOnchain/opentick](https://github.com/RitOnchain/opentick)** — ⭐ 1,641 · 260.0/day · HTML · since 2026-12-19
-   > Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup…
-2. **[danielwh2/dormer](https://github.com/danielwh2/dormer)** — ⭐ 410 · 196.3/day · Rust · since 2026-12-23
-   > A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.
-3. **[t8y2/motty](https://github.com/t8y2/motty)** — ⭐ 5,603 · 86.6/day · Go · since 2026-10-22
-   > SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser…
+1. **[jagdishjia/oobabooga](https://github.com/jagdishjia/oobabooga)** — ⭐ 409 · 99.8/day · Rust · since 2026-12-22
+   > For LLM tinkerers, Oobabooga is the web interface that runs local language models and lets you chat with them from a browser.
+2. **[replit/amuse](https://github.com/replit/amuse)** — ⭐ 215 · 5.7/day · TypeScript · since 2026-11-19
+   > Self-hosted personal AI agent: research, a live browser, reminders and small apps, with approvals before actions. Runs on your own computer…
 
 ## Ads & paid growth
 
@@ -71,19 +89,19 @@ _Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[bellumstudio/android-reels-blocker-benchmarks](https://github.com/bellumstudio/android-reels-blocker-benchmarks)** — ⭐ 288 · 35.3/day · Python · since 2026-12-17
-   > Open 2026 privacy, Data safety and feature benchmark of 10 Android Reels and Shorts blockers (including BlockR), with an ADB harness to…
-2. **[shyamplus7185/videocopilot-heat-distortion](https://github.com/shyamplus7185/videocopilot-heat-distortion)** — ⭐ 417 · 34.6/day · Rust · since 2026-12-14
-   > Videocopilot Heat Distortion; heat haze and distortion plugin for the Windows desktop; turbulent refraction, depth-based falloff, animated…
-3. **[roman-ozkan01/redgiant-magic-bullet-film](https://github.com/roman-ozkan01/redgiant-magic-bullet-film)** — ⭐ 414 · 34.3/day · Rust · since 2026-12-14
-   > Redgiant Magic Bullet Film is a film emulation plugin for color grading on Windows. Includes 22 motion picture film stocks, separate…
+1. **[cuiqianqian1117-commits/fish-it-script](https://github.com/cuiqianqian1117-commits/fish-it-script)** — ⭐ 282 · 106.3/day · HTML · since 2026-12-24
+   > Fish It Script reels in catches and marks nearby fish and chests on radar.
+2. **[Lakebirdwest8184/redgiant-vfx-spot-clone-tracker](https://github.com/Lakebirdwest8184/redgiant-vfx-spot-clone-tracker)** — ⭐ 537 · 41.2/day · Rust · since 2026-12-14
+   > For VFX artists doing cleanup work, Redgiant Vfx Spot Clone Tracker is the Windows tool that removes spots and blemishes frame by frame…
+3. **[Net-firE-black/blackmagic-ultrastudio-4k-mini-setup](https://github.com/Net-firE-black/blackmagic-ultrastudio-4k-mini-setup)** — ⭐ 537 · 41.2/day · Rust · since 2026-12-14
+   > Blackmagic Ultrastudio 4K Mini Setup configures the capture and playback device for Thunderbolt-based video work on Windows.
 
 🌱 **Rising fast** — small repos gaining stars (7d)
 
-4. **[sotowei1991/redgiant-magic-bullet-denoiser-iii](https://github.com/sotowei1991/redgiant-magic-bullet-denoiser-iii)** — ⭐ 413 · 📈 413⭐ in 12d · Rust · since 2026-12-14
-   > Redgiant Magic Bullet Denoiser III is a video noise reduction plugin for Windows editors. Supports temporal denoising, footage grain…
-5. **[rudi-semenov/redgiant-magic-bullet-renoiser](https://github.com/rudi-semenov/redgiant-magic-bullet-renoiser)** — ⭐ 411 · 📈 411⭐ in 12d · Rust · since 2026-12-14
-   > Redgiant Magic Bullet Renoiser is a noise reduction plugin for video editors on Windows. Includes temporal denoising, chroma noise cleanup…
+4. **[Long-lin2003/redgiant-vfx-supercomp](https://github.com/Long-lin2003/redgiant-vfx-supercomp)** — ⭐ 536 · 📈 536⭐ in 13d · Rust · since 2026-12-14
+   > Red Giant VFX Supercomp packages the company's compositing toolset for Windows artists, adding time-warp controls and layered glow stacking…
+5. **[lightwoodstack38/blackmagic-fairlight-console-19](https://github.com/lightwoodstack38/blackmagic-fairlight-console-19)** — ⭐ 534 · 📈 534⭐ in 13d · Rust · since 2026-12-14
+   > Mixes and masters multitrack sessions with full console control and DAW integration on Windows using Blackmagic Fairlight Console 19.
 
 ## E-commerce & Shopify
 
@@ -91,8 +109,7 @@ _Nothing new this run._
 
 ## Brand systems & creative ops
 
-1. **[jubayer910/Loopo](https://github.com/jubayer910/Loopo)** — ⭐ 155 · 9.8/day · TypeScript · since 2026-12-10
-   > Free, open-source dashboard design system: 378 React + Tailwind CSS v4 components and 18 pages, light and dark tokens, and a matching Figma…
+_Nothing new this run._
 
 ---
 
