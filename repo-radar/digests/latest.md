@@ -1,31 +1,31 @@
-# 🛰️ Repo Radar — 2026-12-30
+# 🛰️ Repo Radar — 2026-12-31
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
-_24 new · last 120d · ≥150⭐ · momentum + 7-day risers._
+_19 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[Celiknaledi1987/phidata](https://github.com/Celiknaledi1987/phidata)** — ⭐ 518 · 72.8/day · Rust · since 2026-12-22
-   > Phidata is a Python framework for building AI agents with memory and knowledge, used by developers to wire tools and models together and…
-2. **[Hemantdong9179/weaviate](https://github.com/Hemantdong9179/weaviate)** — ⭐ 515 · 72.4/day · Rust · since 2026-12-22
-   > Weaviate is an open-source vector database for semantic and hybrid search. Supports vector embeddings, hybrid BM25 search and self-hosted…
-3. **[DeployNet552/privategpt](https://github.com/DeployNet552/privategpt)** — ⭐ 514 · 72.2/day · Rust · since 2026-12-22
-   > PrivateGPT is a local question-answering tool that lets you chat with your own documents without sending data to the cloud.
+1. **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — ⭐ 5,547 · 1079.0/day · JavaScript · since 2026-12-25
+   > A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+2. **[realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp)** — ⭐ 1,017 · 117.5/day · TypeScript · since 2026-12-22
+   > Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini…
+3. **[nassim-arifette/mobile-runner](https://github.com/nassim-arifette/mobile-runner)** — ⭐ 1,202 · 94.3/day · Rust · since 2026-12-18
+   > Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.
 
 🌱 **Rising fast** — small repos gaining stars (7d)
 
-4. **[opencacheslow1987/anythingllm](https://github.com/opencacheslow1987/anythingllm)** — ⭐ 515 · 📈 515⭐ in 7d · Rust · since 2026-12-22
-   > For teams deploying private AI assistants, AnythingLLM is the local app that turns documents into chat-ready workspaces and exposes them…
-5. **[ramonw18/llama-stack](https://github.com/ramonw18/llama-stack)** — ⭐ 512 · 📈 512⭐ in 7d · Rust · since 2026-12-22
-   > Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and…
+4. **[Andrea-ellis1991/llamaindex](https://github.com/Andrea-ellis1991/llamaindex)** — ⭐ 587 · 📈 587⭐ in 8d · Rust · since 2026-12-22
+   > Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers…
+5. **[jacquelineflores1998/cherry-audio-synth-stack-4](https://github.com/jacquelineflores1998/cherry-audio-synth-stack-4)** — ⭐ 590 · 📈 590⭐ in 8d · Rust · since 2026-12-22
+   > Stacks and layers modular synthesizer emulations with preset browsing and MIDI mapping in Cherry Audio Synth Stack 4.
 
 ## Multimodal AI
 
-1. **[skydivelight/SkydiveLight](https://github.com/skydivelight/SkydiveLight)** — ⭐ 239 · 67.9/day · Python · since 2026-12-26
-   > A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly…
-2. **[ZackO2o/NaiZi](https://github.com/ZackO2o/NaiZi)** — ⭐ 177 · 20.0/day · Rust · since 2026-12-21
-   > 100% Native Zero-Loss Pure Rust + Blackwell sm_121a Inference Engine for 4x DGX Spark (GB10) @ 2200 MHz | 290.7 tok/s Structured Decode |…
+1. **[Heman10x-NGU/whisper.blood](https://github.com/Heman10x-NGU/whisper.blood)** — ⭐ 212 · 50.9/day · Python · since 2026-12-26
+   > Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy…
+2. **[erdemozkan/vlc-live-subs](https://github.com/erdemozkan/vlc-live-subs)** — ⭐ 229 · 10.6/day · Rust · since 2026-12-09
+   > Live translated subtitles for any stream or video in VLC, made offline on your own computer. Whisper + TranslateGemma-4B / NLLB-200, up to…
 
 ## Marketing & analytics tech
 
@@ -33,28 +33,26 @@ _Nothing new this run._
 
 ## Web/app dev stack
 
-_Nothing new this run._
+1. **[aoede-works/nyxis](https://github.com/aoede-works/nyxis)** — ⭐ 326 · 4.9/day · Lean · since 2026-10-26
+   > A Lean backend framework whose authorization safety is formally proven. The developer writes only a Cedar schema and policies; handlers are…
 
 ## Self-development & productivity
 
-1. **[cliweb84/bakoma-tex](https://github.com/cliweb84/bakoma-tex)** — ⭐ 696 · 42.2/day · Rust · since 2026-12-13
-   > Bakoma Tex; LaTeX and TeX document editor for Windows; syntax highlighting, spell checking, PDF export, project management. Academic and…
-2. **[RAGTUX-COM/Scoria](https://github.com/RAGTUX-COM/Scoria)** — ⭐ 152 · 2.0/day · Rust · since 2026-10-15
-   > A native knowledge base in Rust and GPUI that opens Obsidian vaults unchanged: same folder, .obsidian config, Markdown, canvas and bases.
+1. **[AffPapa/Kaban](https://github.com/AffPapa/Kaban)** — ⭐ 766 · 766.0/day · Swift · since 2026-12-30
+   > Kaban для macOS — браузер на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой. English guide included.
+2. **[Mariowatson09/marvin-ai](https://github.com/Mariowatson09/marvin-ai)** — ⭐ 586 · 72.4/day · Rust · since 2026-12-22
+   > For developers and IT teams automating desktop workflows, Marvin AI is the Windows assistant that answers questions and runs tasks from…
+3. **[Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules)** — ⭐ 583 · 71.7/day · Rust · since 2026-12-22
+   > For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for…
 
 ## Claude & agent design craft
 
-1. **[Cli-red/autogen](https://github.com/Cli-red/autogen)** — ⭐ 513 · 71.8/day · Rust · since 2026-12-22
-   > Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow…
-2. **[naled1d07/metagpt](https://github.com/naled1d07/metagpt)** — ⭐ 510 · 71.7/day · Rust · since 2026-12-22
-   > MetaGPT builds a multi-agent framework for software development teams, where role-based agents turn a one-line requirement into design docs…
-3. **[allenkhaled659/multi-on](https://github.com/allenkhaled659/multi-on)** — ⭐ 510 · 71.7/day · Rust · since 2026-12-22
-   > Multi On is a browser automation tool that lets AI agents perform web tasks like form filling and data extraction across sites.
-
-🌱 **Rising fast** — small repos gaining stars (7d)
-
-4. **[modelcracker/Zero-Dollar-V1-Base](https://github.com/modelcracker/Zero-Dollar-V1-Base)** — ⭐ 177 · 📈 177⭐ in 9d · Python · since 2026-12-20
-   > InfiX-V1-Base analysis • DeepSeek-V4 tokenizer, 18 identical lines of Step-3.5 code, MiMo and GLM design matches. We examine the base-model…
+1. **[lukaizj/prompt-gallery](https://github.com/lukaizj/prompt-gallery)** — ⭐ 573 · 82.5/day · JavaScript · since 2026-12-24
+   > 27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI…
+2. **[preciousd37/opendevin](https://github.com/preciousd37/opendevin)** — ⭐ 584 · 72.1/day · Rust · since 2026-12-22
+   > Opendevin; open source software engineering agent for the terminal; sandboxed code execution, multi-step task solving and model-agnostic…
+3. **[ZiChuanLan/agent-purge](https://github.com/ZiChuanLan/agent-purge)** — ⭐ 2,965 · 44.4/day · JavaScript · since 2026-10-25
+   > One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a…
 
 ## Community & social media management
 
@@ -66,17 +64,12 @@ _Nothing new this run._
 
 ## Meta inbox & omnichannel AI agents
 
-1. **[blackshrub/wavepost](https://github.com/blackshrub/wavepost)** — ⭐ 40 · 9.1/day · Rust · since 2026-12-25
-   > Free, self-hosted WhatsApp API and gateway, the most capable you can run yourself. REST, webhooks, an MCP server for AI agents, n8n…
+1. **[setall-ai/setall](https://github.com/setall-ai/setall)** — ⭐ 313 · 18.7/day · TypeScript · since 2026-12-14
+   > Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
 
 ## Wildcard — adjacent leverage
 
-1. **[sqlpxc/airhand](https://github.com/sqlpxc/airhand)** — ⭐ 2,628 · 44.1/day · Rust · since 2026-10-31
-   > Low-latency remote desktop in Rust. Connect directly on your LAN or run your own relay. Stream at up to 120 fps over QUIC with end-to-end…
-2. **[waw666waw666/RegisterHub](https://github.com/waw666waw666/RegisterHub)** — ⭐ 1,010 · 23.1/day · TypeScript · since 2026-11-16
-   > 万能注册机模板 — 注册一切 | Universal account registration automation framework with an AI agent
-3. **[Nimbleway/webrouter](https://github.com/Nimbleway/webrouter)** — ⭐ 384 · 4.7/day · Python · since 2026-10-08
-   > The open source web gateway for AI agents. Connect to web search, scraping, browsers and 690+ data APIs through one interface, manage…
+_Nothing new this run._
 
 ## Ads & paid growth
 
@@ -84,26 +77,21 @@ _Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[QingBhatia/redgiant-knoll-light-factory](https://github.com/QingBhatia/redgiant-knoll-light-factory)** — ⭐ 714 · 44.4/day · Rust · since 2026-12-14
-   > Redgiant Knoll Light Factory; lens flare plugin for Windows compositing; preset flare libraries, editable light elements, multi-layer glow…
-2. **[KilicThanh/redgiant-pluraleyes-4](https://github.com/KilicThanh/redgiant-pluraleyes-4)** — ⭐ 703 · 43.7/day · Rust · since 2026-12-14
-   > Redgiant Pluraleyes 4 is sync software that aligns audio and video clips from multiple cameras and recorders into a single timeline on…
-3. **[Austinromero1992/ayon](https://github.com/Austinromero1992/ayon)** — ⭐ 705 · 43.2/day · Rust · since 2026-12-13
-   > Ayon is a pipeline management platform that oversees creative production workflows across VFX and animation studios.
+1. **[rainlogicapi/videocopilot-orb](https://github.com/rainlogicapi/videocopilot-orb)** — ⭐ 772 · 45.3/day · Rust · since 2026-12-14
+   > Videocopilot Orb is a particle and 3D scene tool for After Effects that builds animated motion graphics elements directly inside…
+2. **[trivediahmet9309/videocopilot-saber](https://github.com/trivediahmet9309/videocopilot-saber)** — ⭐ 767 · 44.9/day · Rust · since 2026-12-14
+   > For video editors and motion designers, Videocopilot Saber is the free plugin that adds energy beam and lightsaber effects to After Effects.
+3. **[Sea-warm02/videocopilot-optical-flares](https://github.com/Sea-warm02/videocopilot-optical-flares)** — ⭐ 765 · 44.8/day · Rust · since 2026-12-14
+   > Renders and composites lens flares with GPU-accelerated presets and 3D occlusion tracking in the Windows plugin Optical Flares.
 
 ## E-commerce & Shopify
 
-1. **[MakeSomeFakeNews/lemon-ecom](https://github.com/MakeSomeFakeNews/lemon-ecom)** — ⭐ 169 · 3.5/day · Java · since 2026-11-11
-   > 柠檬跨境ERP：一套系统管好全球店铺。开源免费、可私有化部署的跨境电商 ERP，支持亚马逊、速卖通、虾皮、Lazada、TikTok Shop、Temu、eBay、Shopify、沃尔玛等 11 个平台，覆盖刊登定价、订单发货、FBA…
+_Nothing new this run._
 
 ## Brand systems & creative ops
 
-1. **[ExcellenceFogStrut/adobe-lightroom-v-10](https://github.com/ExcellenceFogStrut/adobe-lightroom-v-10)** — ⭐ 165 · 8.5/day · — · since 2026-12-10
-   > Adobe Lightroom v10 is a professional photo editing and digital asset management software that enables photographers to organize…
-2. **[hhikr/endfield-ui-skill](https://github.com/hhikr/endfield-ui-skill)** — ⭐ 336 · 4.6/day · Dart · since 2026-10-17
-   > 帮助agent做出终末地风格的ui
-3. **[agshinrajabov/no-slop-design](https://github.com/agshinrajabov/no-slop-design)** — ⭐ 187 · 1.6/day · Python · since 2026-09-03
-   > A design skill for coding agents: research, a real moodboard, design tokens and platform rules — so the output does not read as…
+1. **[AnaArsonist/ruido](https://github.com/AnaArsonist/ruido)** — ⭐ 231 · 18.6/day · TypeScript · since 2026-12-18
+   > A programmable sonic design system for the web. Create signature UI sounds in code with Web Audio. No audio files or runtime dependencies.
 
 ---
 
