@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.2.0 — 2027-01-01
+
+Added a **Breakouts this week** section — the fix for surfacing recent hits.
+
+### Added
+- **🔥 Breakouts this week** at the top of every digest: a cross-lane list of
+  repos **born in the last `breakout_within_days` (14)** already past
+  **`breakout_min_stars` (500)**, ranked by stars/day (fastest first),
+  `breakout_count` (6) shown. Isolates the week's serious new hits from the
+  established giants that dominate the lane rankings.
+- New settings: `breakout_within_days`, `breakout_min_stars`, `breakout_count`.
+
+
 ## v1.1.0 — 2027-01-01
 
 Refocused on **large, fast-growing** repos in five areas.

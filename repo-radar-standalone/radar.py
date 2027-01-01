@@ -255,7 +255,8 @@ def clip(s, n=140):
     return s[:n].rsplit(" ", 1)[0].rstrip(".,;:—- ") + "…"
 
 
-def render(results, now, new_count, within, min_stars, header_image=""):
+def render(results, now, new_count, within, min_stars, header_image="",
+           breakouts=None, breakout_within=14, breakout_min_stars=500):
     lines = [f"# 🛰️ Repo Radar — {now:%Y-%m-%d}", ""]
     # Header image slot: a banner if header_image is set, else an empty placeholder.
     lines += [f"![Repo Radar]({header_image})" if header_image else "<!-- image slot -->", ""]
@@ -263,6 +264,23 @@ def render(results, now, new_count, within, min_stars, header_image=""):
         lines += [f"_{new_count} new · last {within}d · ≥{min_stars}⭐ · momentum + 7-day risers._", ""]
     else:
         lines += ["No new repos cleared the bar this run.", ""]
+
+    if breakouts:
+        lines += [f"## 🔥 Breakouts this week",
+                  "",
+                  f"_Born in the last {breakout_within} days, already ≥{breakout_min_stars:,}⭐ — fastest first._",
+                  ""]
+        for i, r in enumerate(breakouts, 1):
+            lang = r.get("language") or "—"
+            created = r["created_at"][:10]
+            desc = clip((r.get("description") or "").strip()) or "_no description_"
+            age = r.get("_age_days", 1)
+            lines.append(
+                f"{i}. **[{r['full_name']}]({r['html_url']})** — "
+                f"⭐ {r['stargazers_count']:,} · 🔥 {r['_vel']:.0f}/day · {age}d old · {lang}"
+            )
+            lines.append(f"   > {desc}")
+        lines.append("")
 
     for name, repos in results:
         lines.append(f"## {name}")
@@ -302,6 +320,9 @@ def collect(cfg, now):
     rising_count = int(st.get("rising_count", 2))           # extra "rising fast" picks per lane
     rising_max_stars = int(st.get("rising_max_stars", 1500))  # "small" ceiling for risers
     rising_within = int(st.get("rising_within_days", 7))     # cold-start window when no history
+    breakout_within = int(st.get("breakout_within_days", 14))   # "this week(ish)" age gate
+    breakout_min_stars = int(st.get("breakout_min_stars", 500)) # serious-traction floor for a young repo
+    breakout_count = int(st.get("breakout_count", 6))          # size of the top Breakouts section
     langs = {l.lower() for l in (st.get("languages") or [])}
     excl_owners = {o.lower() for o in (st.get("exclude_owners") or [])}
     excl_kw = [k.lower() for k in (st.get("exclude_keywords") or [])]
@@ -316,6 +337,7 @@ def collect(cfg, now):
     run_seen = set()          # dedupe across themes within a single run
     results = []
     new_count = 0
+    all_repos = {}            # every candidate across lanes, for the Breakouts section
 
     for theme in cfg.get("themes", []):
         name = theme["name"]
@@ -343,6 +365,7 @@ def collect(cfg, now):
         for repo in bucket.values():
             repo["_score"], repo["_vel"] = score(repo, now)
             ranked.append(repo)
+            all_repos.setdefault(repo["full_name"], repo)
             # record today's star count so future runs can measure 7-day deltas
             history.setdefault(repo["full_name"], []).append([today, repo["stargazers_count"]])
         ranked.sort(key=lambda r: r["_score"], reverse=True)
@@ -385,25 +408,43 @@ def collect(cfg, now):
         results.append((name, fresh))
         new_count += len(fresh)
 
-    return results, new_count, within, min_stars, seen, seen_repos, history
+    # Breakouts this week — across all lanes: young (<= breakout_within days) repos
+    # with serious traction (>= breakout_min_stars), fastest first. Only new ones.
+    breakouts = []
+    for r in all_repos.values():
+        if r["full_name"] in seen_repos:
+            continue
+        age = (now - parse_dt(r["created_at"])).days
+        if age <= breakout_within and r.get("stargazers_count", 0) >= breakout_min_stars:
+            r["_age_days"] = max(age, 1)
+            breakouts.append(r)
+    breakouts.sort(key=lambda r: r["_vel"], reverse=True)
+    breakouts = breakouts[:breakout_count]
+
+    return (results, new_count, within, min_stars, seen, seen_repos, history,
+            breakouts, breakout_within, breakout_min_stars)
 
 
 def main():
     cfg = yaml.safe_load(CONFIG.read_text())
     now = datetime.now(timezone.utc)
 
-    results, new_count, within, min_stars, seen, seen_repos, history = collect(cfg, now)
+    results, new_count, within, min_stars, seen, seen_repos, history, \
+        breakouts, breakout_within, breakout_min_stars = collect(cfg, now)
 
     header_image = (cfg.get("settings", {}) or {}).get("header_image", "")
-    digest = render(results, now, new_count, within, min_stars, header_image)
+    digest = render(results, now, new_count, within, min_stars, header_image,
+                    breakouts, breakout_within, breakout_min_stars)
     DIGESTS.mkdir(exist_ok=True)
     (DIGESTS / f"{now:%Y-%m-%d}.md").write_text(digest)
     (DIGESTS / "latest.md").write_text(digest)
-    print(f"\nWrote digest for {now:%Y-%m-%d} — {new_count} new repos")
+    print(f"\nWrote digest for {now:%Y-%m-%d} — {new_count} new repos, {len(breakouts)} breakouts")
 
     for _, repos in results:
         for r in repos:
             seen_repos[r["full_name"]] = now.strftime("%Y-%m-%d")
+    for r in breakouts:
+        seen_repos[r["full_name"]] = now.strftime("%Y-%m-%d")
     SEEN.write_text(json.dumps(seen, indent=2, sort_keys=True) + "\n")
     STARS.write_text(json.dumps(prune_history(history, now), sort_keys=True) + "\n")
 
@@ -465,10 +506,22 @@ def selftest():
     assert rising_velocity("acme/tiny-router", 320, hist, now) > 0
     assert prune_history(hist, now)  # keeps recent snapshot
 
-    digest = render([("AI agents & LLM tooling", [top, rising])], now, 2, 120, 50)
+    # a breakout: young + serious traction
+    breakout = {
+        "full_name": "acme/rocket", "html_url": "https://github.com/acme/rocket",
+        "name": "rocket", "description": "Brand-new and blowing up.",
+        "owner": {"login": "acme"}, "language": "Go", "stargazers_count": 4200,
+        "created_at": (now - timedelta(days=6)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "pushed_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "_age_days": 6,
+    }
+    breakout["_score"], breakout["_vel"] = score(breakout, now)
+
+    digest = render([("AI agents & LLM tooling", [top, rising])], now, 2, 120, 50,
+                    breakouts=[breakout], breakout_within=14, breakout_min_stars=500)
     assert "agent-kit" in digest
     assert "/day" in digest
     assert "Fastest-growing" in digest and "+210⭐/7d" in digest
+    assert "Breakouts this week" in digest and "acme/rocket" in digest and "6d old" in digest
     assert fake[0]["_vel"] > 0
     print(digest)
     print("selftest OK")
