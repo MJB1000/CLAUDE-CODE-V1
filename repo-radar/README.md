@@ -16,7 +16,7 @@ ranked digest. Edit `interests.yml` anytime to retune.
 3. Results are **ranked by size + momentum**, and each lane adds a
    **🚀 Fastest-growing** pair — the biggest 7-day star gains.
 4. Each digest opens with **🔥 Breakouts this week** — repos born in the last 14
-   days already past ≥500⭐, fastest (stars/day) first.
+   days past ≥500⭐, **plus any-age repos that gained ≥300⭐ in ~7 days**. Fastest first.
 5. Anything already in `seen.json` is dropped, so each digest shows only repos
    you haven't been shown before.
 6. The digest is written to `digests/YYYY-MM-DD.md` (+ `digests/latest.md`),

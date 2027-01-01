@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.2.1 — 2027-01-01
+
+Breakouts now also catch **established repos that suddenly surge**, not just new ones.
+
+### Changed
+- **🔥 Breakouts this week** now includes two kinds: **NEW** (created in the last
+  `breakout_within_days` with `≥ breakout_min_stars`) and **SURGE** (any age, gained
+  `≥ breakout_surge_7d` (300) stars over ~7 days via real `stars.json` deltas, total
+  `≥ breakout_min_stars`). Each row tags which (`🔥 N/day · 3d old` vs `📈 +N⭐/7d · 2y old`).
+- New setting `breakout_surge_7d`. Surges appear once ~a week of history exists.
+
 ## v1.2.0 — 2027-01-01
 
 Added a **Breakouts this week** section — the fix for surfacing recent hits.

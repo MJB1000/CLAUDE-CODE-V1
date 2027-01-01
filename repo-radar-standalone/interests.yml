@@ -13,6 +13,7 @@ settings:
   breakout_within_days: 14        # "this week(ish)" age gate for the top Breakouts section
   breakout_min_stars: 500         # serious-traction floor: a young repo needs this many stars to be a breakout
   breakout_count: 6               # how many breakouts to show at the top
+  breakout_surge_7d: 300          # min stars gained over ~7d for an ESTABLISHED repo to count as a breakout
   header_image: "https://raw.githubusercontent.com/MJB1000/repo-radar/main/assets/banner.png"  # banner atop each digest; empty = placeholder slot
   languages: []                   # optional allowlist e.g. [Python, TypeScript]; empty = any
   exclude_owners: [MJB1000]       # skip your own repos

@@ -255,6 +255,15 @@ def clip(s, n=140):
     return s[:n].rsplit(" ", 1)[0].rstrip(".,;:—- ") + "…"
 
 
+def human_age(days):
+    """Compact age label: 5d, 3mo, 2y."""
+    if days < 30:
+        return f"{days}d"
+    if days < 365:
+        return f"{days // 30}mo"
+    return f"{days // 365}y"
+
+
 def render(results, now, new_count, within, min_stars, header_image="",
            breakouts=None, breakout_within=14, breakout_min_stars=500):
     lines = [f"# 🛰️ Repo Radar — {now:%Y-%m-%d}", ""]
@@ -268,16 +277,14 @@ def render(results, now, new_count, within, min_stars, header_image="",
     if breakouts:
         lines += [f"## 🔥 Breakouts this week",
                   "",
-                  f"_Born in the last {breakout_within} days, already ≥{breakout_min_stars:,}⭐ — fastest first._",
+                  f"_New this week or surging — serious traction (≥{breakout_min_stars:,}⭐), fastest first._",
                   ""]
         for i, r in enumerate(breakouts, 1):
             lang = r.get("language") or "—"
-            created = r["created_at"][:10]
             desc = clip((r.get("description") or "").strip()) or "_no description_"
-            age = r.get("_age_days", 1)
             lines.append(
                 f"{i}. **[{r['full_name']}]({r['html_url']})** — "
-                f"⭐ {r['stargazers_count']:,} · 🔥 {r['_vel']:.0f}/day · {age}d old · {lang}"
+                f"⭐ {r['stargazers_count']:,} · {r.get('_breakout_tag', '')} · {lang}"
             )
             lines.append(f"   > {desc}")
         lines.append("")
@@ -323,6 +330,7 @@ def collect(cfg, now):
     breakout_within = int(st.get("breakout_within_days", 14))   # "this week(ish)" age gate
     breakout_min_stars = int(st.get("breakout_min_stars", 500)) # serious-traction floor for a young repo
     breakout_count = int(st.get("breakout_count", 6))          # size of the top Breakouts section
+    breakout_surge_7d = int(st.get("breakout_surge_7d", 300))  # min stars gained over ~7d for an established surge
     langs = {l.lower() for l in (st.get("languages") or [])}
     excl_owners = {o.lower() for o in (st.get("exclude_owners") or [])}
     excl_kw = [k.lower() for k in (st.get("exclude_keywords") or [])]
@@ -408,17 +416,33 @@ def collect(cfg, now):
         results.append((name, fresh))
         new_count += len(fresh)
 
-    # Breakouts this week — across all lanes: young (<= breakout_within days) repos
-    # with serious traction (>= breakout_min_stars), fastest first. Only new ones.
+    # Breakouts this week — across all lanes, the week's serious hits:
+    #   • NEW:   created <= breakout_within days, already >= breakout_min_stars
+    #   • SURGE: any age, gained >= breakout_surge_7d stars over ~7 days (real
+    #     delta from stars.json) and total >= breakout_min_stars
+    # Ranked by recent stars/day. Surges need ~a week of history before they appear.
     breakouts = []
     for r in all_repos.values():
-        if r["full_name"] in seen_repos:
+        fn = r["full_name"]
+        if fn in seen_repos:
             continue
-        age = (now - parse_dt(r["created_at"])).days
-        if age <= breakout_within and r.get("stargazers_count", 0) >= breakout_min_stars:
-            r["_age_days"] = max(age, 1)
-            breakouts.append(r)
-    breakouts.sort(key=lambda r: r["_vel"], reverse=True)
+        stars = r.get("stargazers_count", 0)
+        if stars < breakout_min_stars:
+            continue
+        age = max((now - parse_dt(r["created_at"])).days, 1)
+        v7 = rising_velocity(fn, stars, history, now)
+        is_surge = v7 is not None and v7 * 7 >= breakout_surge_7d
+        is_new = age <= breakout_within
+        if not (is_surge or is_new):
+            continue
+        if is_surge:
+            r["_breakout_vel"] = v7
+            r["_breakout_tag"] = f"📈 +{v7 * 7:.0f}⭐/7d · {human_age(age)} old"
+        else:
+            r["_breakout_vel"] = r["_vel"]
+            r["_breakout_tag"] = f"🔥 {r['_vel']:.0f}/day · {human_age(age)} old"
+        breakouts.append(r)
+    breakouts.sort(key=lambda r: r["_breakout_vel"], reverse=True)
     breakouts = breakouts[:breakout_count]
 
     return (results, new_count, within, min_stars, seen, seen_repos, history,
@@ -506,22 +530,35 @@ def selftest():
     assert rising_velocity("acme/tiny-router", 320, hist, now) > 0
     assert prune_history(hist, now)  # keeps recent snapshot
 
-    # a breakout: young + serious traction
+    # a NEW breakout: young + serious traction
     breakout = {
         "full_name": "acme/rocket", "html_url": "https://github.com/acme/rocket",
         "name": "rocket", "description": "Brand-new and blowing up.",
         "owner": {"login": "acme"}, "language": "Go", "stargazers_count": 4200,
         "created_at": (now - timedelta(days=6)).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "pushed_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "_age_days": 6,
+        "pushed_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
     breakout["_score"], breakout["_vel"] = score(breakout, now)
+    breakout["_breakout_vel"] = breakout["_vel"]
+    breakout["_breakout_tag"] = f"🔥 {breakout['_vel']:.0f}/day · {human_age(6)} old"
+
+    # a SURGE breakout: old repo, big 7-day gain
+    surge = {
+        "full_name": "acme/oldtimer", "html_url": "https://github.com/acme/oldtimer",
+        "name": "oldtimer", "description": "Two years old, surging this week.",
+        "owner": {"login": "acme"}, "language": "Rust", "stargazers_count": 50000,
+        "created_at": (now - timedelta(days=730)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "pushed_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "_breakout_vel": 900.0, "_breakout_tag": f"📈 +6300⭐/7d · {human_age(730)} old",
+    }
 
     digest = render([("AI agents & LLM tooling", [top, rising])], now, 2, 120, 50,
-                    breakouts=[breakout], breakout_within=14, breakout_min_stars=500)
+                    breakouts=[surge, breakout], breakout_within=14, breakout_min_stars=500)
     assert "agent-kit" in digest
     assert "/day" in digest
     assert "Fastest-growing" in digest and "+210⭐/7d" in digest
     assert "Breakouts this week" in digest and "acme/rocket" in digest and "6d old" in digest
+    assert "acme/oldtimer" in digest and "+6300⭐/7d" in digest and "2y old" in digest
     assert fake[0]["_vel"] > 0
     print(digest)
     print("selftest OK")
