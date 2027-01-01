@@ -1,7 +1,7 @@
 # The Claude Code curation routine
 
 The GitHub Action (`.github/workflows/radar.yml`) does the *scouting* — it finds
-repos and commits a raw digest **every day at 08:00 AEST** (22:00 UTC). This
+repos and commits a raw digest **every Monday at 08:00 AEST** (22:00 UTC). This
 routine adds the *judgment*: a Claude session reads the fresh digest and emails
 you a curated shortlist of what actually matters. Two ways to run it.
 
@@ -11,7 +11,7 @@ you a curated shortlist of what actually matters. Two ways to run it.
 
 In Claude Code on the web: connect this repo, then create a **scheduled Action**.
 
-- **Schedule:** `0 23 * * *` (23:00 UTC = 09:00 AEST daily — one hour after the
+- **Schedule:** `0 23 * * 0` (Sun 23:00 UTC = Mon 09:00 AEST — one hour after the
   radar Action commits the digest).
 - **Repo / branch:** `MJB1000/repo-radar` · `main`
 - **Connectors:** enable **Gmail** (to draft the email). GitHub is in scope.
@@ -20,8 +20,8 @@ In Claude Code on the web: connect this repo, then create a **scheduled Action**
 Paste this as the prompt:
 
 ```
-You are my Repo Radar curator for the MJB1000/repo-radar repo, run daily.
-A GitHub Action runs every day at 08:00 AEST and commits a fresh digest to
+You are my Repo Radar curator for the MJB1000/repo-radar repo, run weekly.
+A GitHub Action runs every Monday at 08:00 AEST and commits a fresh digest to
 digests/latest.md. Your job runs after it and adds the judgment the script
 can't. Work read-only: do NOT commit, push, or open PRs.
 
@@ -29,22 +29,19 @@ Steps:
 1. Read digests/latest.md. If it's missing or older than 5 days, run
    `python radar.py --selftest` to confirm the script is healthy, then read the
    newest file in digests/.
-2. Read watchlist.md and interests.yml for my priorities.
+2. Read interests.yml for my focus areas.
 3. From the digest, pick the 5-8 repos that genuinely matter to me this week.
    Priority order:
-     (a) Meta inbox / omnichannel AI agents that classify, route, and draft
-         initial replies — anything for triaging customers vs influencer/collab
-         prospects across Messenger/Instagram/WhatsApp.
-     (b) Claude & agent design craft — skills, subagents, prompt/context
-         engineering, evals.
-     (c) Self-development / PKM tooling.
-     (d) Customer-service and community/social AI agents.
-   Ignore crypto/trading noise.
+     (a) Agentic workflows — agent orchestration, multi-agent, workflow automation.
+     (b) Marketing skills — marketing-automation, AI content/SEO/copywriting skills.
+     (c) Video editing via Claude workflows — AI/ffmpeg video pipelines, Claude video tooling.
+     (d) Vibe-code video games, and Grok bot / xAI integrations.
+   Favour LARGE and FAST-GROWING repos. Ignore crypto/trading noise.
 4. For each pick: one line on what it is + one line on why it matters to me or
-   what I'd do with it. Flag any repo that could replace a custom build I'm
-   weighing — especially the Meta-inbox classify/route/respond stack.
-5. Call out any NEW entrant in the Meta-inbox niche measured against the
-   watchlist.md baseline. That's the highest-signal event of the week.
+   what I'd do with it. Flag any repo worth adopting or that could replace a
+   build I'm weighing.
+5. Call out the single biggest 7-day riser across all lanes — that's the
+   highest-signal event of the week.
 6. Create a Gmail draft to matthewjbedwell@gmail.com, subject
    "Repo Radar — curated <today's date>", body = the curated brief in clean
    markdown. Leave it as a DRAFT; do not send.
@@ -67,7 +64,7 @@ run before trusting the schedule**:
 name: Repo Radar — curate
 on:
   schedule:
-    - cron: "0 23 * * *"    # daily 09:00 AEST — 1h after the scout run
+    - cron: "0 23 * * 0"    # Mon 09:00 AEST — 1h after the scout run
   workflow_dispatch: {}
 permissions:
   contents: read

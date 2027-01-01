@@ -1,5 +1,23 @@
 # Changelog
 
+## v1.1.0 — 2027-01-01
+
+Refocused on **large, fast-growing** repos in five areas.
+
+### Changed
+- **Lanes → 5 focus areas:** Marketing skills · Agentic workflows · Vibe-code
+  video games · Video editing via Claude workflows · Grok bot integration
+  workflows. (Replaces the previous 14 broad lanes.)
+- **"Large" floor:** `min_stars` 150 → **500** globally; young niches (vibe-code
+  games, video editing, Grok) keep lower per-lane floors so they aren't starved.
+- **Wider window:** `created_within_days` 120 → **365**, so established large
+  repos qualify, not just brand-new ones.
+- **"Fastest-growing" group:** the second per-lane group is now about *growth,
+  not smallness* — the biggest 7-day star gains (no small-size cap;
+  `rising_max_stars` raised to 50000).
+- **Cadence:** daily → **weekly** (Mondays 08:00 AEST). Curation routine moves to
+  Mondays 09:00 AEST.
+
 ## v1.0.0 — 2026-06-20
 
 First packaged release. A self-running GitHub trend radar that scouts new,

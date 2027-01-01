@@ -273,7 +273,7 @@ def render(results, now, new_count, within, min_stars, header_image=""):
         rising_header_shown = False
         for i, r in enumerate(repos, 1):
             if r.get("_group") == "rising" and not rising_header_shown:
-                lines += ["", "🌱 **Rising fast** — small repos gaining stars (7d)", ""]
+                lines += ["", "🚀 **Fastest-growing** — biggest 7-day star gains", ""]
                 rising_header_shown = True
             lang = r.get("language") or "—"
             created = r["created_at"][:10]
@@ -353,9 +353,9 @@ def collect(cfg, now):
             r["_group"] = "top"
             run_seen.add(r["full_name"])
 
-        # 2) rising fast — small repos gaining stars over ~7 days. Prefer a real
-        # 7-day delta from history; fall back to brand-new small repos (all stars
-        # earned within rising_within days) until history accrues.
+        # 2) fastest-growing — biggest star gains over ~7 days. Prefer a real
+        # 7-day delta from history; fall back to the newest high-velocity repos
+        # until history accrues. rising_max_stars caps size (set high = no cap).
         chosen = {r["full_name"] for r in top}
         real, proxy = [], []
         for r in ranked:
@@ -468,7 +468,7 @@ def selftest():
     digest = render([("AI agents & LLM tooling", [top, rising])], now, 2, 120, 50)
     assert "agent-kit" in digest
     assert "/day" in digest
-    assert "Rising fast" in digest and "+210⭐/7d" in digest
+    assert "Fastest-growing" in digest and "+210⭐/7d" in digest
     assert fake[0]["_vel"] > 0
     print(digest)
     print("selftest OK")

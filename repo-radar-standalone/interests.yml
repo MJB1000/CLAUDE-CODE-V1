@@ -1,16 +1,15 @@
 # Repo Radar — what to hunt for.
-# Inferred from your repos (CLAUDE_MEMORY, knowledge-vault-mcp-server,
-# claude-mcp-setup, video-vision, MEETING-EMOTION-ANALYSER, marketing-team,
-# wipertech-comment-dashboard, session-signal, family-dashboard ...).
-# Edit freely — add/remove queries and themes, then the next run picks them up.
+# Focus: LARGE and FAST-GROWING repos in five areas — marketing skills, agentic
+# workflows, vibe-code video games, video editing via Claude workflows, and Grok
+# bot integration workflows. Edit freely; the next run picks it up.
 
 settings:
-  created_within_days: 120        # only repos created this recently count as "new"
-  min_stars: 150                  # global popularity floor; a theme can override with its own min_stars
-  per_theme: 3                    # headline "top momentum" picks per theme each digest
-  rising_count: 2                 # extra "rising fast" picks per theme (small repos gaining stars over ~7d)
-  rising_max_stars: 1500          # "small" ceiling for the rising-fast group
-  rising_within_days: 7           # cold-start window: brand-new small repos count as risers until 7-day history accrues
+  created_within_days: 365        # look back a year so established large repos qualify
+  min_stars: 500                  # "large" floor; niche lanes lower it with their own min_stars
+  per_theme: 3                    # headline picks per lane, ranked by size + momentum
+  rising_count: 2                 # extra "fastest-growing (7d)" picks per lane
+  rising_max_stars: 50000         # no real size cap — the rising group is about growth, not smallness
+  rising_within_days: 7           # cold-start window until 7-day star history accrues
   header_image: "https://raw.githubusercontent.com/MJB1000/repo-radar/main/assets/banner.png"  # banner atop each digest; empty = placeholder slot
   languages: []                   # optional allowlist e.g. [Python, TypeScript]; empty = any
   exclude_owners: [MJB1000]       # skip your own repos
@@ -23,135 +22,51 @@ settings:
     - cheatsheet
     - "100-days"
 
-# Each theme is a set of GitHub search queries. The script appends the recency +
-# star floor automatically, sorts by stars, then re-ranks by momentum (stars/day).
-# Query syntax = GitHub repo search: topic:x, "phrase in:name,description", language:x ...
+# Each lane is a set of GitHub search queries. The script appends the recency +
+# star floor automatically, sorts by stars, then re-ranks by momentum (stars/day)
+# and surfaces the fastest 7-day growers.
 themes:
-  - name: AI agents & LLM tooling
-    queries:
-      - "topic:mcp"
-      - "topic:model-context-protocol"
-      - "topic:ai-agents"
-      - "topic:agent-framework"
-      - "topic:llm-agent"
-      - "topic:rag"
-      - "claude anthropic in:name,description,readme"
-      - "mcp server in:name,description"
-
-  - name: Multimodal AI
-    queries:
-      - "topic:multimodal"
-      - "topic:vision-language-model"
-      - "topic:video-understanding"
-      - "topic:speech-to-text"
-      - "emotion recognition in:name,description"
-      - "video analysis in:name,description"
-
-  - name: Marketing & analytics tech
+  - name: Marketing skills
     queries:
       - "topic:marketing-automation"
-      - "topic:product-analytics"
-      - "analytics dashboard in:name,description"
-      - "attribution marketing in:name,description"
-      - "sentiment analysis in:name,description"
+      - "marketing skill in:name,description"
+      - "ai marketing in:name,description"
+      - "content marketing ai in:name,description"
+      - "copywriting ai in:name,description"
+      - "seo ai in:name,description"
 
-  - name: Web/app dev stack
+  - name: Agentic workflows
     queries:
-      - "topic:supabase"
-      - "topic:shadcn-ui"
-      - "nextjs starter in:name,description"
-      - "saas boilerplate in:name,description"
-
-  - name: Self-development & productivity
-    queries:
-      - "topic:personal-knowledge-management"
-      - "topic:second-brain"
-      - "topic:productivity"
-      - "topic:quantified-self"
-      - "topic:zettelkasten"
-      - "habit tracker in:name,description"
-      - "life os in:name,description"
-
-  - name: Claude & agent design craft
-    min_stars: 80                 # niche corner — lower the floor so it isn't starved
-    queries:
-      - "topic:prompt-engineering"
-      - "topic:context-engineering"
-      - "claude code skill in:name,description"
-      - "subagent OR multi-agent in:name,description"
-      - "topic:llm-evaluation"
-      - "agent design in:name,description"
-
-  - name: Community & social media management
-    queries:
-      - "topic:social-media-management"
-      - "topic:community-management"
-      - "social media scheduler in:name,description"
-      - "social media automation in:name,description"
-      - "discord community bot in:name,description"
-
-  - name: Customer-service AI agents
-    queries:
-      - "topic:customer-support"
-      - "topic:conversational-ai"
-      - "customer service agent in:name,description"
-      - "support ticket ai in:name,description"
-      - "helpdesk ai in:name,description"
-      - "ai chatbot support in:name,description"
-
-  - name: Meta inbox & omnichannel AI agents
-    min_stars: 40                 # emerging niche — low floor to catch early entrants
-    queries:
-      - "topic:chatwoot"
-      - "topic:whatsapp-bot"
-      - "omnichannel inbox in:name,description"
-      - "instagram dm in:name,description"
-      - "messenger bot ai in:name,description"
-      - "social inbox ai in:name,description"
-      - "lead qualification ai in:name,description"
-
-  - name: Wildcard — adjacent leverage
-    # Not in your stated lanes, but areas I think give you leverage: automation to
-    # wire your tools together, browser/computer-use agents, agent reliability,
-    # voice agents, design-to-code, and self-hosted breakouts. Retune or drop freely.
-    queries:
+      - "topic:ai-agents"
+      - "topic:agentic-workflow"
+      - "topic:multi-agent"
+      - "topic:agent-orchestration"
       - "topic:workflow-automation"
-      - "topic:browser-automation"
-      - "topic:ai-observability"
-      - "topic:voice-assistant"
-      - "topic:design-to-code"
-      - "topic:self-hosted"
+      - "agentic workflow in:name,description"
 
-  - name: Ads & paid growth
+  - name: Vibe-code video games
+    min_stars: 150                # young niche — lower floor so it isn't starved
     queries:
-      - "topic:facebook-ads"
-      - "topic:google-ads"
-      - "topic:digital-advertising"
-      - "meta ads in:name,description"
-      - "ad creative generator in:name,description"
-      - "paid media in:name,description"
+      - "vibe coding game in:name,description"
+      - "ai game generator in:name,description"
+      - "topic:game-development"
+      - "browser game in:name,description"
+      - "topic:threejs"
 
-  - name: Short-form video & content production
+  - name: Video editing via Claude workflows
+    min_stars: 150                # niche — lower floor
     queries:
       - "topic:video-editing"
-      - "topic:short-video"
-      - "topic:tiktok"
-      - "captions generator in:name,description"
-      - "reels in:name,description"
-      - "storyboard ai in:name,description"
+      - "video editing ai in:name,description"
+      - "claude video in:name,description"
+      - "ffmpeg ai in:name,description"
+      - "auto video editor in:name,description"
 
-  - name: E-commerce & Shopify
+  - name: Grok bot integration workflows
+    min_stars: 80                 # emerging niche — low floor to catch early entrants
     queries:
-      - "topic:shopify"
-      - "topic:ecommerce"
-      - "topic:headless-commerce"
-      - "shopify app in:name,description"
-      - "product feed in:name,description"
-
-  - name: Brand systems & creative ops
-    queries:
-      - "topic:design-system"
-      - "topic:brand-guidelines"
-      - "brand assets in:name,description"
-      - "digital asset management in:name,description"
-      - "creative automation in:name,description"
+      - "grok in:name,description"
+      - "grok bot in:name,description"
+      - "grok api in:name,description"
+      - "xai grok in:name,description"
+      - "topic:grok"

@@ -1,23 +1,20 @@
 # 🛰️ Repo Radar
 
-Finds **new GitHub repos that are gaining stars fast** in the areas you actually
-work in — AI agents & LLM tooling, multimodal AI, marketing/analytics tech, and
-your web/app dev stack. Runs itself daily and hands you a ranked digest.
-
-Your interests were inferred from your repos (`CLAUDE_MEMORY`,
-`knowledge-vault-mcp-server`, `claude-mcp-setup`, `video-vision`,
-`MEETING-EMOTION-ANALYSER`, `marketing-team`, `wipertech-comment-dashboard`,
-`session-signal`, `family-dashboard` …). Edit `interests.yml` anytime to retune.
+Finds **large, fast-growing GitHub repos** in five focus areas — marketing
+skills, agentic workflows, vibe-code video games, video editing via Claude
+workflows, and Grok bot integration workflows. Runs itself weekly and hands you a
+ranked digest. Edit `interests.yml` anytime to retune.
 
 ## How it works
 
 1. A scheduled GitHub Action (`.github/workflows/repo-radar.yml`) runs
-   **every day at 08:00 AEST** (22:00 UTC; and on-demand from the Actions tab).
-2. `radar.py` reads `interests.yml`, runs each theme's search queries against the
-   GitHub Search API, filtered to repos **created in the last 120 days** with
-   **≥50★**.
-3. Results are **ranked by momentum** — *stars per day* since creation — so a
-   3-week-old repo at 1.8k★ beats a stale one that's been coasting.
+   **every Monday at 08:00 AEST** (22:00 UTC; and on-demand from the Actions tab).
+2. `radar.py` reads `interests.yml`, runs each lane's search queries against the
+   GitHub Search API, filtered to repos **created in the last 365 days** above a
+   **large** star floor (`min_stars: 500`, with lower per-lane overrides for young
+   niches).
+3. Results are **ranked by size + momentum**, and each lane adds a
+   **🚀 Fastest-growing** pair — the biggest 7-day star gains.
 4. Anything already in `seen.json` is dropped, so each digest shows only repos
    you haven't been shown before.
 5. The digest is written to `digests/YYYY-MM-DD.md` (+ `digests/latest.md`),
