@@ -1,72 +1,56 @@
-# 🛰️ Repo Radar — 2026-06-19
+# 🛰️ Repo Radar — 2027-01-01
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
-_41 new · last 120d · ≥150⭐ · momentum + 7-day risers._
+_19 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code)** — ⭐ 9,935 · 1051.0/day · TypeScript · since 2026-06-10
-   > MiMo Code: Where Models and Agents Co-Evolve
-2. **[omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent)** — ⭐ 4,041 · 479.1/day · Python · since 2026-06-11
-   > Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap…
-3. **[BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus)** — ⭐ 20,121 · 451.7/day · Rust · since 2026-05-06
-   > An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex变得更好用更舒服
+1. **[TargetZero1/paperbat](https://github.com/TargetZero1/paperbat)** — ⭐ 1,560 · 70.1/day · Rust · since 2026-12-09
+   > Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server.
+2. **[Ilhamyildiz62/make-mcp](https://github.com/Ilhamyildiz62/make-mcp)** — ⭐ 602 · 66.0/day · Rust · since 2026-12-22
+   > Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Developers building…
+3. **[malhotrawesley/smolagents](https://github.com/malhotrawesley/smolagents)** — ⭐ 601 · 65.9/day · Rust · since 2026-12-22
+   > Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling…
 
 🌱 **Rising fast** — small repos gaining stars (7d)
 
-4. **[2417467487-hub/Trend2Video-Pro](https://github.com/2417467487-hub/Trend2Video-Pro)** — ⭐ 211 · 📈 211⭐ in 11d · Python · since 2026-06-08
-   > Trend-to-Video Agent Framework for publish-ready short video packages
+4. **[Jtarasov78/baml-boundary](https://github.com/Jtarasov78/baml-boundary)** — ⭐ 602 · 📈 +282⭐/7d · Rust · since 2026-12-22
+   > Baml Boundary; digital rights and policy boundary tool for the Windows desktop; license boundary mapping, entitlement checks and audit…
+5. **[owllogiclong07/deepeval](https://github.com/owllogiclong07/deepeval)** — ⭐ 600 · 📈 600⭐ in 9d · Rust · since 2026-12-22
+   > For AI engineers evaluating LLM outputs, Deepeval is the Python library that scores responses with tests and grading rubrics.
 
 ## Multimodal AI
 
-1. **[StarTrail-org/PixelRAG](https://github.com/StarTrail-org/PixelRAG)** — ⭐ 461 · 21.3/day · Python · since 2026-05-29
-   > The end of web parsing. The beginning of scalable pixel-native search.
-2. **[marswaveai/TypeNo](https://github.com/marswaveai/TypeNo)** — ⭐ 877 · 10.0/day · Swift · since 2026-03-24
-   > A free, open source, privacy-first voice input app for macOS.
-3. **[PatterAI/Patter](https://github.com/PatterAI/Patter)** — ⭐ 711 · 9.7/day · Python · since 2026-04-07
-   > Open-source voice-AI SDK. The Vapi/Retell alternative for builders who want to own the stack. Give your AI agent a phone number in 4 lines…
+1. **[mahimairaja/tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood)** — ⭐ 260 · 169.1/day · Python · since 2026-12-30
+   > TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version )
 
 ## Marketing & analytics tech
 
-1. **[vybenetwork/solana-wallet-pnl-profit-and-loss-api](https://github.com/vybenetwork/solana-wallet-pnl-profit-and-loss-api)** — ⭐ 192 · 3.4/day · TypeScript · since 2026-04-24
-   > Solana Wallet PnL API: This repo demonstrates how to use Vybe Solana wallet PnL APIs to fetch, filter, and analyze per-wallet profit and…
-2. **[nlethetech/nepse-quant-terminal](https://github.com/nlethetech/nepse-quant-terminal)** — ⭐ 164 · 2.2/day · Python · since 2026-04-07
-   > Terminal-based NEPSE quant trading dashboard with paper trading, backtesting, analytics, and AI agent support.
-3. **[zubair-trabzada/ai-trading-claude](https://github.com/zubair-trabzada/ai-trading-claude)** — ⭐ 169 · 2.3/day · Python · since 2026-04-07
-   > AI trading research engine for Claude Code. Analyze stocks (technical, fundamental, sentiment, risk, thesis), options strategies, sector…
+1. **[ogentoai/bloodstat](https://github.com/ogentoai/bloodstat)** — ⭐ 196 · 188.0/day · JavaScript · since 2026-12-31
+   > The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood.
+2. **[hitrich/prodspan](https://github.com/hitrich/prodspan)** — ⭐ 174 · 174.0/day · TypeScript · since 2026-12-31
+   > Self-hosted product analytics for tracing customer feedback, releases and revenue risk to what you build next.
 
 ## Web/app dev stack
 
-1. **[OtterMind/Nubase](https://github.com/OtterMind/Nubase)** — ⭐ 309 · 26.7/day · Java · since 2026-06-08
-   > 🔥🔥🔥 Turn AI-written code into real apps. Nubase is an open-source, AI-native backend platform for AI Coding, agentic applications, and…
-2. **[veloxbase/veloxdb](https://github.com/veloxbase/veloxdb)** — ⭐ 429 · 4.6/day · TypeScript · since 2026-03-17
-   > PostgreSQL management, built for developers
-3. **[kimlawtech/korean-privacy-terms](https://github.com/kimlawtech/korean-privacy-terms)** — ⭐ 257 · 4.1/day · Go Template · since 2026-04-18
-   > 한국 법령 기반 개인정보처리방침·이용약관 자동 생성 Claude Code 스킬. 2025.4.21 작성지침 및 2026.3 개정 법령 반영.
+_Nothing new this run._
 
 ## Self-development & productivity
 
-1. **[viperrcrypto/Siftly](https://github.com/viperrcrypto/Siftly)** — ⭐ 2,539 · 23.6/day · TypeScript · since 2026-03-04
-   > Local Twitter/X bookmark organizer with AI categorization and mindmap visualization
-2. **[Astro-Han/karpathy-llm-wiki](https://github.com/Astro-Han/karpathy-llm-wiki)** — ⭐ 1,164 · 15.4/day · — · since 2026-04-05
-   > Agent Skills-compatible LLM wiki for Claude Code, Cursor, and Codex. Build a Karpathy-style knowledge base from raw sources, citations, and…
-3. **[elvisun/newsjack](https://github.com/elvisun/newsjack)** — ⭐ 463 · 14.8/day · Go · since 2026-05-19
-   > The open-source skills that turn your agent into a full PR team.
+1. **[Nuneskhanh1/boltai](https://github.com/Nuneskhanh1/boltai)** — ⭐ 595 · 65.1/day · Rust · since 2026-12-22
+   > Boltai is a desktop AI chat client for macOS and Windows. Supports multiple AI providers, custom prompt libraries and local model…
+2. **[Inginnng/EditHere](https://github.com/Inginnng/EditHere)** — ⭐ 2,346 · 21.0/day · C++ · since 2026-09-11
+   > Drag UI elements directly on screenshots or video frames — send exact visual layout diffs to Claude Code, Cursor & Codex via MCP.
 
 ## Claude & agent design craft
 
-1. **[op7418/guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill)** — ⭐ 3,779 · 161.2/day · HTML · since 2026-05-27
-   > 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts…
-2. **[open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)** — ⭐ 4,540 · 159.5/day · JavaScript · since 2026-05-22
-   > Git. Ship. Done - Core
-3. **[mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)** — ⭐ 16,731 · 146.1/day · Python · since 2026-02-25
-   > 754 structured cybersecurity skills for AI agents · Mapped to 5 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND & NIST AI RMF ·…
-
-🌱 **Rising fast** — small repos gaining stars (7d)
-
-4. **[baskduf/FableCodex](https://github.com/baskduf/FableCodex)** — ⭐ 315 · 📈 315⭐ in 5d · Python · since 2026-06-14
-   > 🗿 FableCodex is a Codex-style coding agent workflow that plans like Fable.
+1. **[anomalyco/bleed](https://github.com/anomalyco/bleed)** — ⭐ 1,076 · 434.3/day · — · since 2026-12-29
+   > A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
+2. **[Benchmarks-Last-Exam/BenchAuditor](https://github.com/Benchmarks-Last-Exam/BenchAuditor)** — ⭐ 177 · 32.3/day · Python · since 2026-12-26
+   > Benchmarks test AI. BenchAuditor tests the benchmarks.
+3. **[superj0107/dsh-pojia](https://github.com/superj0107/dsh-pojia)** — ⭐ 472 · 13.1/day · JavaScript · since 2026-11-26
+   > dsh-pojia v1.4.0 — DSH 破甲融合包：宿主清洗 + 破甲内核 + 流式拒答拦截 + CoT 档位控制 + 500 题评测台 · 支持 DSH 0.3.0-rc.4 · 交付率 50%→94% 实测 · 求 Star 支持开源！
 
 ## Community & social media management
 
@@ -78,69 +62,39 @@ _Nothing new this run._
 
 ## Meta inbox & omnichannel AI agents
 
-1. **[iPythoning/b2b-sdr-agent-template](https://github.com/iPythoning/b2b-sdr-agent-template)** — ⭐ 121 · 1.4/day · Shell · since 2026-03-23
-   > Open-source AI SDR template for B2B export. 10-stage sales pipeline, 10 cron jobs, 4-engine memory, multi-channel…
-2. **[vinikjkkj/zapo](https://github.com/vinikjkkj/zapo)** — ⭐ 72 · 0.8/day · TypeScript · since 2026-03-17
-   > 🧩 Lightweight, high-performance TypeScript library for the WhatsApp Web protocol, built for multi-session scale, low memory usage…
-3. **[kobie3717/baileys-antiban](https://github.com/kobie3717/baileys-antiban)** — ⭐ 81 · 0.7/day · TypeScript · since 2026-02-21
-   > Anti-ban middleware for Baileys — human-like messaging patterns to protect your WhatsApp number
+_Nothing new this run._
 
 ## Wildcard — adjacent leverage
 
-1. **[jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)** — ⭐ 24,787 · 255.5/day · JavaScript · since 2026-03-14
-   > Make Any Website into CLI & Use your logged-in browser by AI agent.
-2. **[browser-use/browser-harness](https://github.com/browser-use/browser-harness)** — ⭐ 15,102 · 236.5/day · Python · since 2026-04-17
-   > Browser Harness | Self-healing harness that enables LLMs to complete any task.
-3. **[h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura)** — ⭐ 15,962 · 236.4/day · Rust · since 2026-04-13
-   > The headless browser for AI agents and web scraping
-
-🌱 **Rising fast** — small repos gaining stars (7d)
-
-4. **[dongshuyan/compass-skills](https://github.com/dongshuyan/compass-skills)** — ⭐ 337 · 📈 337⭐ in 4d · Python · since 2026-06-15
-   > 司南：个性化 AI 任务总控 Skills 系统 /COMPASS: Personal Alignment Skills OS for AI Agents
-5. **[YuriCrystal/ai-avatar-bot](https://github.com/YuriCrystal/ai-avatar-bot)** — ⭐ 154 · 📈 154⭐ in 10d · HTML · since 2026-06-09
-   > 可一行嵌入任何網站的 Live2D 語音 AI 虛擬人元件 — 皮肉分離、零金鑰、神經語音可選
+1. **[Valen-Team/Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive)** — ⭐ 909 · 53.8/day · JavaScript · since 2026-12-15
+   > Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text…
 
 ## Ads & paid growth
 
-1. **[nowork-studio/NotFair](https://github.com/nowork-studio/NotFair)** — ⭐ 2,935 · 34.7/day · TypeScript · since 2026-03-27
-   > Open-source Claude Code skills for SEO, GEO, Google Ads, Meta Ads
-2. **[mathiaschu/meta-ads-analyzer](https://github.com/mathiaschu/meta-ads-analyzer)** — ⭐ 367 · 3.2/day · Shell · since 2026-02-26
-   > Meta Ads Analyzer skill + MCP server for Claude Code. Breakdown Effect, Learning Phase, and expert-level campaign diagnosis.
-3. **[ivangfalco/ads-skills](https://github.com/ivangfalco/ads-skills)** — ⭐ 177 · 2.4/day · Python · since 2026-04-07
-   > Ivan Falco's Ads Skills for Claude Code - LinkedIn, Meta, and Google Ads. 40+ strategy files, 39 API scripts. Built by the Head of Growth…
+_Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[bytedance/Bernini](https://github.com/bytedance/Bernini)** — ⭐ 890 · 41.4/day · Python · since 2026-05-29
-   > Bernini is a unified framework for video generation and editing that combines an MLLM-based semantic planner with a DiT-based renderer.
-2. **[Forget-C/Jellyfish](https://github.com/Forget-C/Jellyfish)** — ⭐ 4,182 · 39.6/day · Python · since 2026-03-06
-   > An end-to-end production workspace for AI-generated short dramas. From script input to structured storyboarding, consistency management…
-3. **[EpicCatbirdHub/CapCut-Pro-26](https://github.com/EpicCatbirdHub/CapCut-Pro-26)** — ⭐ 318 · 26.6/day · — · since 2026-06-07
-   > CapCut Pro - All-in-one video editor with trending effects, templates, and social media optimization. Comprehensive guide with setup…
+1. **[simmonsmanoj/maxon-red-giant-vfx-suite](https://github.com/simmonsmanoj/maxon-red-giant-vfx-suite)** — ⭐ 778 · 43.0/day · Rust · since 2026-12-14
+   > Maxon Red Giant Vfx Suite; visual effects plugin collection for Windows desktop; keying, tracking and lens distortion tools, particle…
+2. **[umeshc46/videocopilot-sure-target-2](https://github.com/umeshc46/videocopilot-sure-target-2)** — ⭐ 774 · 42.8/day · Rust · since 2026-12-14
+   > VideoCopilot Sure Target 2 is a camera targeting and animation tool for After Effects. Includes multi-target tracking, smooth camera moves…
+3. **[app-sun-97/jalview](https://github.com/app-sun-97/jalview)** — ⭐ 787 · 42.6/day · Rust · since 2026-12-13
+   > Jalview; multiple sequence alignment editor for the Windows desktop; MSA editing, phylogenetic trees, annotation tracks, and structure…
 
 🌱 **Rising fast** — small repos gaining stars (7d)
 
-4. **[GridToucanRank/CapCut-Quick-Patch](https://github.com/GridToucanRank/CapCut-Quick-Patch)** — ⭐ 270 · 📈 270⭐ in 11d · C++ · since 2026-06-07
-   > CapCut Pro - All-in-one video editor with trending effects, templates, and social media optimization. Comprehensive guide with setup…
+4. **[polishedsh/social-sdk](https://github.com/polishedsh/social-sdk)** — ⭐ 903 · 📈 +12⭐/7d · TypeScript · since 2026-09-08
+   > Publish posts and read replies across social platforms.
 
 ## E-commerce & Shopify
 
-1. **[yuqie6/ProductFlow](https://github.com/yuqie6/ProductFlow)** — ⭐ 195 · 3.3/day · Python · since 2026-04-22
-   > gpt-image-2 画图工作台 / Self-hosted workbench for AI copy, posters, image sessions, and visual product workflows
-2. **[nexscope-ai/eCommerce-Skills](https://github.com/nexscope-ai/eCommerce-Skills)** — ⭐ 272 · 2.9/day · Python · since 2026-03-18
-   > E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online…
-3. **[nexscope-ai/Amazon-Skills](https://github.com/nexscope-ai/Amazon-Skills)** — ⭐ 292 · 2.9/day · Python · since 2026-03-10
-   > Free AI agent skills for Amazon sellers— keyword research, competitor analysis, listing audit & more. Works with OpenClaw, Claude Code…
+_Nothing new this run._
 
 ## Brand systems & creative ops
 
-1. **[arnabbagxd/Brand-building-skills](https://github.com/arnabbagxd/Brand-building-skills)** — ⭐ 198 · 22.8/day · Shell · since 2026-06-11
-   > Brand building skills for Claude Code and AI agents. strategy, naming, identity, voice, positioning, messaging, auditing, and launch
-2. **[Owl-Listener/designer-skills](https://github.com/Owl-Listener/designer-skills)** — ⭐ 1,605 · 15.4/day · Markdown · since 2026-03-07
-   > Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.
-3. **[bergside/typeui](https://github.com/bergside/typeui)** — ⭐ 1,203 · 11.1/day · TypeScript · since 2026-03-03
-   > Build better UI with Codex, Claude, Cursor and other AI tools
+1. **[martaio1994/acdsee-photo-studio-professional-2026](https://github.com/martaio1994/acdsee-photo-studio-professional-2026)** — ⭐ 160 · 31.6/day · Rust · since 2026-12-27
+   > Acdsee Photo Studio Professional 2026; digital asset management and photo editing for Windows desktop; RAW development, non-destructive…
 
 ---
 
