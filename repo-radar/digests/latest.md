@@ -1,4 +1,4 @@
-# 🛰️ Repo Radar — 2026-12-31
+# 🛰️ Repo Radar — 2027-01-01
 
 ![Repo Radar](https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png)
 
@@ -6,53 +6,51 @@ _19 new · last 120d · ≥150⭐ · momentum + 7-day risers._
 
 ## AI agents & LLM tooling
 
-1. **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — ⭐ 5,547 · 1079.0/day · JavaScript · since 2026-12-25
-   > A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-2. **[realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp)** — ⭐ 1,017 · 117.5/day · TypeScript · since 2026-12-22
-   > Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini…
-3. **[nassim-arifette/mobile-runner](https://github.com/nassim-arifette/mobile-runner)** — ⭐ 1,202 · 94.3/day · Rust · since 2026-12-18
-   > Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both.
+1. **[TargetZero1/paperbat](https://github.com/TargetZero1/paperbat)** — ⭐ 1,560 · 70.1/day · Rust · since 2026-12-09
+   > Free, offline PDF editor built in pure Rust. 7.23 MB desktop app (Tauri + Leptos WASM), 46-command CLI, and 44-tool sandboxed MCP server.
+2. **[Ilhamyildiz62/make-mcp](https://github.com/Ilhamyildiz62/make-mcp)** — ⭐ 602 · 66.0/day · Rust · since 2026-12-22
+   > Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Developers building…
+3. **[malhotrawesley/smolagents](https://github.com/malhotrawesley/smolagents)** — ⭐ 601 · 65.9/day · Rust · since 2026-12-22
+   > Smolagents is a lightweight Python library for building code-writing AI agents. Supports sandboxed code execution, multi-step tool calling…
 
 🌱 **Rising fast** — small repos gaining stars (7d)
 
-4. **[Andrea-ellis1991/llamaindex](https://github.com/Andrea-ellis1991/llamaindex)** — ⭐ 587 · 📈 587⭐ in 8d · Rust · since 2026-12-22
-   > Llamaindex; data framework for LLM applications; document indexing, retrieval pipelines and query engines, agent workflows. Developers…
-5. **[jacquelineflores1998/cherry-audio-synth-stack-4](https://github.com/jacquelineflores1998/cherry-audio-synth-stack-4)** — ⭐ 590 · 📈 590⭐ in 8d · Rust · since 2026-12-22
-   > Stacks and layers modular synthesizer emulations with preset browsing and MIDI mapping in Cherry Audio Synth Stack 4.
+4. **[Jtarasov78/baml-boundary](https://github.com/Jtarasov78/baml-boundary)** — ⭐ 602 · 📈 +282⭐/7d · Rust · since 2026-12-22
+   > Baml Boundary; digital rights and policy boundary tool for the Windows desktop; license boundary mapping, entitlement checks and audit…
+5. **[owllogiclong07/deepeval](https://github.com/owllogiclong07/deepeval)** — ⭐ 600 · 📈 600⭐ in 9d · Rust · since 2026-12-22
+   > For AI engineers evaluating LLM outputs, Deepeval is the Python library that scores responses with tests and grading rubrics.
 
 ## Multimodal AI
 
-1. **[Heman10x-NGU/whisper.blood](https://github.com/Heman10x-NGU/whisper.blood)** — ⭐ 212 · 50.9/day · Python · since 2026-12-26
-   > Whisper speech-to-text engine in Blood 0.0.22 and Apple Metal. 403 KB binary, 8-lane batched decoding, 3.0x faster than whisper.cpp greedy…
-2. **[erdemozkan/vlc-live-subs](https://github.com/erdemozkan/vlc-live-subs)** — ⭐ 229 · 10.6/day · Rust · since 2026-12-09
-   > Live translated subtitles for any stream or video in VLC, made offline on your own computer. Whisper + TranslateGemma-4B / NLLB-200, up to…
+1. **[mahimairaja/tinyasr.blood](https://github.com/mahimairaja/tinyasr.blood)** — ⭐ 260 · 169.1/day · Python · since 2026-12-30
+   > TinyASR's model in Blood and Metal - 190x Faster than realtime ( GPU Version )
 
 ## Marketing & analytics tech
 
-_Nothing new this run._
+1. **[ogentoai/bloodstat](https://github.com/ogentoai/bloodstat)** — ⭐ 196 · 188.0/day · JavaScript · since 2026-12-31
+   > The PostHog alternative that is one program and a 2 MB download. Keep your PostHog SDK, change 2 lines. Written in Blood.
+2. **[hitrich/prodspan](https://github.com/hitrich/prodspan)** — ⭐ 174 · 174.0/day · TypeScript · since 2026-12-31
+   > Self-hosted product analytics for tracing customer feedback, releases and revenue risk to what you build next.
 
 ## Web/app dev stack
 
-1. **[aoede-works/nyxis](https://github.com/aoede-works/nyxis)** — ⭐ 326 · 4.9/day · Lean · since 2026-10-26
-   > A Lean backend framework whose authorization safety is formally proven. The developer writes only a Cedar schema and policies; handlers are…
+_Nothing new this run._
 
 ## Self-development & productivity
 
-1. **[AffPapa/Kaban](https://github.com/AffPapa/Kaban)** — ⭐ 766 · 766.0/day · Swift · since 2026-12-30
-   > Kaban для macOS — браузер на Swift и WebKit с отдельными профилями, документами, таблицами, заметками и почтой. English guide included.
-2. **[Mariowatson09/marvin-ai](https://github.com/Mariowatson09/marvin-ai)** — ⭐ 586 · 72.4/day · Rust · since 2026-12-22
-   > For developers and IT teams automating desktop workflows, Marvin AI is the Windows assistant that answers questions and runs tasks from…
-3. **[Moreiramarilyn/cursor-rules](https://github.com/Moreiramarilyn/cursor-rules)** — ⭐ 583 · 71.7/day · Rust · since 2026-12-22
-   > For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for…
+1. **[Nuneskhanh1/boltai](https://github.com/Nuneskhanh1/boltai)** — ⭐ 595 · 65.1/day · Rust · since 2026-12-22
+   > Boltai is a desktop AI chat client for macOS and Windows. Supports multiple AI providers, custom prompt libraries and local model…
+2. **[Inginnng/EditHere](https://github.com/Inginnng/EditHere)** — ⭐ 2,346 · 21.0/day · C++ · since 2026-09-11
+   > Drag UI elements directly on screenshots or video frames — send exact visual layout diffs to Claude Code, Cursor & Codex via MCP.
 
 ## Claude & agent design craft
 
-1. **[lukaizj/prompt-gallery](https://github.com/lukaizj/prompt-gallery)** — ⭐ 573 · 82.5/day · JavaScript · since 2026-12-24
-   > 27,036 AI image prompts with real previews across 14 categories & 100 subcategories — searchable zero-login static gallery & open data | AI…
-2. **[preciousd37/opendevin](https://github.com/preciousd37/opendevin)** — ⭐ 584 · 72.1/day · Rust · since 2026-12-22
-   > Opendevin; open source software engineering agent for the terminal; sandboxed code execution, multi-step task solving and model-agnostic…
-3. **[ZiChuanLan/agent-purge](https://github.com/ZiChuanLan/agent-purge)** — ⭐ 2,965 · 44.4/day · JavaScript · since 2026-10-25
-   > One persona, many coding agents. Replace or inject system prompts across codex, claude, opencode, grok, omp, hermes, pi, zcode - with a…
+1. **[anomalyco/bleed](https://github.com/anomalyco/bleed)** — ⭐ 1,076 · 434.3/day · — · since 2026-12-29
+   > A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
+2. **[Benchmarks-Last-Exam/BenchAuditor](https://github.com/Benchmarks-Last-Exam/BenchAuditor)** — ⭐ 177 · 32.3/day · Python · since 2026-12-26
+   > Benchmarks test AI. BenchAuditor tests the benchmarks.
+3. **[superj0107/dsh-pojia](https://github.com/superj0107/dsh-pojia)** — ⭐ 472 · 13.1/day · JavaScript · since 2026-11-26
+   > dsh-pojia v1.4.0 — DSH 破甲融合包：宿主清洗 + 破甲内核 + 流式拒答拦截 + CoT 档位控制 + 500 题评测台 · 支持 DSH 0.3.0-rc.4 · 交付率 50%→94% 实测 · 求 Star 支持开源！
 
 ## Community & social media management
 
@@ -64,12 +62,12 @@ _Nothing new this run._
 
 ## Meta inbox & omnichannel AI agents
 
-1. **[setall-ai/setall](https://github.com/setall-ai/setall)** — ⭐ 313 · 18.7/day · TypeScript · since 2026-12-14
-   > Open Source AI employee: Not a chatbot. A hire. The Open Source Alternative to Viktor.
+_Nothing new this run._
 
 ## Wildcard — adjacent leverage
 
-_Nothing new this run._
+1. **[Valen-Team/Valen-Skydive](https://github.com/Valen-Team/Valen-Skydive)** — ⭐ 909 · 53.8/day · JavaScript · since 2026-12-15
+   > Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text…
 
 ## Ads & paid growth
 
@@ -77,12 +75,17 @@ _Nothing new this run._
 
 ## Short-form video & content production
 
-1. **[rainlogicapi/videocopilot-orb](https://github.com/rainlogicapi/videocopilot-orb)** — ⭐ 772 · 45.3/day · Rust · since 2026-12-14
-   > Videocopilot Orb is a particle and 3D scene tool for After Effects that builds animated motion graphics elements directly inside…
-2. **[trivediahmet9309/videocopilot-saber](https://github.com/trivediahmet9309/videocopilot-saber)** — ⭐ 767 · 44.9/day · Rust · since 2026-12-14
-   > For video editors and motion designers, Videocopilot Saber is the free plugin that adds energy beam and lightsaber effects to After Effects.
-3. **[Sea-warm02/videocopilot-optical-flares](https://github.com/Sea-warm02/videocopilot-optical-flares)** — ⭐ 765 · 44.8/day · Rust · since 2026-12-14
-   > Renders and composites lens flares with GPU-accelerated presets and 3D occlusion tracking in the Windows plugin Optical Flares.
+1. **[simmonsmanoj/maxon-red-giant-vfx-suite](https://github.com/simmonsmanoj/maxon-red-giant-vfx-suite)** — ⭐ 778 · 43.0/day · Rust · since 2026-12-14
+   > Maxon Red Giant Vfx Suite; visual effects plugin collection for Windows desktop; keying, tracking and lens distortion tools, particle…
+2. **[umeshc46/videocopilot-sure-target-2](https://github.com/umeshc46/videocopilot-sure-target-2)** — ⭐ 774 · 42.8/day · Rust · since 2026-12-14
+   > VideoCopilot Sure Target 2 is a camera targeting and animation tool for After Effects. Includes multi-target tracking, smooth camera moves…
+3. **[app-sun-97/jalview](https://github.com/app-sun-97/jalview)** — ⭐ 787 · 42.6/day · Rust · since 2026-12-13
+   > Jalview; multiple sequence alignment editor for the Windows desktop; MSA editing, phylogenetic trees, annotation tracks, and structure…
+
+🌱 **Rising fast** — small repos gaining stars (7d)
+
+4. **[polishedsh/social-sdk](https://github.com/polishedsh/social-sdk)** — ⭐ 903 · 📈 +12⭐/7d · TypeScript · since 2026-09-08
+   > Publish posts and read replies across social platforms.
 
 ## E-commerce & Shopify
 
@@ -90,8 +93,8 @@ _Nothing new this run._
 
 ## Brand systems & creative ops
 
-1. **[AnaArsonist/ruido](https://github.com/AnaArsonist/ruido)** — ⭐ 231 · 18.6/day · TypeScript · since 2026-12-18
-   > A programmable sonic design system for the web. Create signature UI sounds in code with Web Audio. No audio files or runtime dependencies.
+1. **[martaio1994/acdsee-photo-studio-professional-2026](https://github.com/martaio1994/acdsee-photo-studio-professional-2026)** — ⭐ 160 · 31.6/day · Rust · since 2026-12-27
+   > Acdsee Photo Studio Professional 2026; digital asset management and photo editing for Windows desktop; RAW development, non-destructive…
 
 ---
 
