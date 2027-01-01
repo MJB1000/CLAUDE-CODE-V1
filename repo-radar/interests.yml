@@ -10,6 +10,9 @@ settings:
   rising_count: 2                 # extra "fastest-growing (7d)" picks per lane
   rising_max_stars: 50000         # no real size cap — the rising group is about growth, not smallness
   rising_within_days: 7           # cold-start window until 7-day star history accrues
+  breakout_within_days: 14        # "this week(ish)" age gate for the top Breakouts section
+  breakout_min_stars: 500         # serious-traction floor: a young repo needs this many stars to be a breakout
+  breakout_count: 6               # how many breakouts to show at the top
   header_image: "https://raw.githubusercontent.com/MJB1000/claude-code-v1/main/repo-radar/assets/banner.png"  # banner atop each digest; empty = placeholder slot
   languages: []                   # optional allowlist e.g. [Python, TypeScript]; empty = any
   exclude_owners: [MJB1000]       # skip your own repos

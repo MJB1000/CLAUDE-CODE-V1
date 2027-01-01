@@ -1,9 +1,10 @@
-# 🛰️ Repo Radar · v1.1
+# 🛰️ Repo Radar · v1.2
 
 Self-running GitHub trend radar. Finds **large, fast-growing repos** in five focus
-areas, ranks them by size + momentum, writes a **weekly** digest, emails it — and
-(optionally) has a Claude Code routine curate it down to what matters for you.
-See `CHANGELOG.md` for what's in this release.
+areas, leads each digest with the week's **🔥 breakouts** (young repos with serious
+traction), writes a **weekly** digest, emails it — and (optionally) has a Claude
+Code routine curate it down to what matters for you. See `CHANGELOG.md` for
+what's in this release.
 
 ## Interest lanes
 
@@ -29,9 +30,12 @@ Configured in `interests.yml` (edit anytime):
    Action commits each run; until it accrues, the newest high-velocity repos fill
    those slots.
 4. Anything already in `seen.json` is dropped, so each digest is only new repos.
-5. The digest is written to `digests/YYYY-MM-DD.md` (+ `digests/latest.md`),
+5. Each digest opens with **🔥 Breakouts this week** — a cross-lane section of
+   repos born in the last `breakout_within_days` (14) with `≥ breakout_min_stars`
+   (500), fastest (stars/day) first. The week's serious new hits, up top.
+6. The digest is written to `digests/YYYY-MM-DD.md` (+ `digests/latest.md`),
    committed back, and **emailed to you**.
-6. *(Optional)* A Claude Code routine reads the fresh digest and emails you a
+7. *(Optional)* A Claude Code routine reads the fresh digest and emails you a
    curated, opinionated shortlist. See **`ROUTINE.md`**.
 
 ## Set up email (once)
