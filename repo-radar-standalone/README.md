@@ -1,45 +1,33 @@
-# 🛰️ Repo Radar · v1.0
+# 🛰️ Repo Radar · v1.1
 
-Self-running GitHub trend radar. Finds **new repos that are gaining stars fast**
-in the areas you actually work in, ranks them by momentum, writes a **daily**
-digest, emails it — and (optionally) has a Claude Code routine curate the digest
-down to what matters for you. See `CHANGELOG.md` for what's in this release.
+Self-running GitHub trend radar. Finds **large, fast-growing repos** in five focus
+areas, ranks them by size + momentum, writes a **weekly** digest, emails it — and
+(optionally) has a Claude Code routine curate it down to what matters for you.
+See `CHANGELOG.md` for what's in this release.
 
 ## Interest lanes
 
 Configured in `interests.yml` (edit anytime):
 
-1. AI agents & LLM tooling
-2. Multimodal AI
-3. Marketing & analytics tech
-4. Web/app dev stack
-5. Self-development & productivity
-6. Claude & agent design craft
-7. Community & social media management
-8. Customer-service AI agents
-9. **Meta inbox & omnichannel AI agents** — Messenger/Instagram-DM/WhatsApp
-   agents that classify, route, and draft initial replies (customers vs
-   influencer prospects). See `watchlist.md` for the established baseline.
-10. **Wildcard — adjacent leverage** — a curated wildcard: automation,
-    browser/computer-use agents, AI observability, voice agents, design-to-code,
-    self-hosted breakouts. Things outside the core lanes worth a look.
-11. **Ads & paid growth** — Meta/Google ads tooling, ad-creative generation, paid media.
-12. **Short-form video & content production** — video editing, TikTok/Reels, captions, storyboarding.
-13. **E-commerce & Shopify** — Shopify apps, headless commerce, product feeds.
-14. **Brand systems & creative ops** — design systems, brand guidelines, DAM, creative automation.
+1. **Marketing skills** — marketing-automation, AI marketing/content/SEO/copywriting skills.
+2. **Agentic workflows** — AI agents, multi-agent, orchestration, workflow automation.
+3. **Vibe-code video games** — vibe-coded / AI-generated games, browser & three.js games.
+4. **Video editing via Claude workflows** — AI video editing, ffmpeg pipelines, Claude video tooling.
+5. **Grok bot integration workflows** — Grok / xAI bots, APIs, and integrations.
 
 ## How it works
 
 1. A scheduled GitHub Action (`.github/workflows/radar.yml`) runs
-   **every day at 08:00 AEST** (22:00 UTC; and on-demand from the Actions tab).
+   **every Monday at 08:00 AEST** (22:00 UTC; and on-demand from the Actions tab).
 2. `radar.py` reads `interests.yml`, runs each lane's search queries against the
-   GitHub Search API, filtered to repos **created in the last 120 days** above a
-   star floor (global `min_stars`, or a per-lane override).
-3. Each lane shows **5 repos**: the top `per_theme` (3) by **momentum** — *stars
-   per day* since creation — plus a **🌱 Rising fast** group of small repos
-   (≤ `rising_max_stars`) gaining stars over a **~7-day window**. The 7-day signal
-   comes from `stars.json`, a rolling star-count history the Action commits each
-   run; until it accrues, brand-new small repos fill the rising slots.
+   GitHub Search API, filtered to repos **created in the last 365 days** above a
+   star floor (global `min_stars: 500` for "large", or a lower per-lane override
+   for young niches like Grok bots and vibe-code games).
+3. Each lane shows **5 repos**: the top `per_theme` (3) by **size + momentum**,
+   plus a **🚀 Fastest-growing** group of 2 with the **biggest 7-day star gains**.
+   The 7-day signal comes from `stars.json`, a rolling star-count history the
+   Action commits each run; until it accrues, the newest high-velocity repos fill
+   those slots.
 4. Anything already in `seen.json` is dropped, so each digest is only new repos.
 5. The digest is written to `digests/YYYY-MM-DD.md` (+ `digests/latest.md`),
    committed back, and **emailed to you**.
@@ -77,6 +65,5 @@ supplies one automatically.
 | `interests.yml` | What to hunt for. **The knob you turn.** |
 | `radar.py` | Search + rank + digest engine (stdlib + PyYAML only). |
 | `seen.json` | Memory of repos already surfaced — prevents repeats. |
-| `watchlist.md` | Baseline of known players in the Meta-inbox niche. |
 | `digests/` | Dated digests; `latest.md` mirrors the newest. |
 | `ROUTINE.md` | The Claude Code curation routine — prompt + setup. |
